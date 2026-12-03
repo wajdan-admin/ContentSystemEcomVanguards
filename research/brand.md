@@ -245,14 +245,20 @@ Scripts are written against Tier 1 and marked where a Tier 2 clip would upgrade 
 
 ## Open decisions
 
-Six of the original seven are closed. What remains:
-
-1. **Recording cadence.** How often is Talha willing to sit down and film. He is confirmed as the
+1. **Platform. Added 2026-12-03 and now the most important question in this file.**
+   Discovery found Talha's buyer on **YouTube**, not on Reels or TikTok. 25 Amazon-seller
+   channels on the first YouTube query; the same search on Instagram and TikTok returned
+   coupon-stackers and Walmart flippers. Amazon-seller Shorts average **1,213 views**, and
+   long-form in the niche does ten to twenty times that.
+   **This repo is a reel-scripting system, and the research says the buyer watches long YouTube
+   videos.** Decide: short form anyway, YouTube long-form, or both. Everything downstream
+   changes with the answer. See `creators.md` section 1.
+2. **Recording cadence.** How often is Talha willing to sit down and film. He is confirmed as the
    face and the approver; what is not confirmed is frequency. This is now the only unknown that
    can stall the system, because the whole plan rests on one man showing up.
-2. **Social handles.** Deferred by Wajahat 2026-12-03 as not needed yet. Required before the
+3. **Social handles.** Deferred by Wajahat 2026-12-03 as not needed yet. Required before the
    first post, not before scripting.
-3. **Tier 2 footage.** The four captures listed under Production constraints. An ask, not a
+4. **Tier 2 footage.** The four captures listed under Production constraints. An ask, not a
    blocker.
 
 ### Closed

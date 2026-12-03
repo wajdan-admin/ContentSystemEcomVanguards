@@ -19,7 +19,7 @@ a guess later.
 | `research/formats.md` | Carried over. Format mechanics, length findings, hook patterns |
 | `research/brand.md` | **Filled 2026-12-02** from the landing page, the VSL and Wajahat's brief. Seven open decisions remain |
 | `research/vsl-script.md` | The VSL script, extracted and timestamped. Proof constraints and the brand's own framing |
-| `research/creators.md` | **Done 2026-12-03, with a correction at the top.** Adjacent-niche formats, not an Amazon creator list. The searches were mis-aimed |
+| `research/creators.md` | **Rewritten 2026-12-03 from YouTube.** 25 real Amazon-seller channels, the competitor set, and the platform finding |
 | `research/meta-swipe.md` | **Done 2026-12-03.** Free. 12 competitor pages, longest runners, and the finding that the whole category sells ACoS |
 | `research/swipe-file.md` | Does not exist yet. Created on the first reel link |
 
@@ -40,11 +40,14 @@ Nothing about Wajdan's own positioning, proof or clients was copied here.
    content is the highest-performing adjacent subject, which is EcomVanguards' own thesis.
 5. ~~Meta Ad Library pass.~~ Done 2026-12-03, free. **The category all sells ACoS; nobody runs
    the returns-and-refunds angle.** That is the open position.
-6. Re-run creator discovery on **YouTube using seller vocabulary**. The Instagram/TikTok pass
-   missed the niche.
+6. ~~Re-run creator discovery on YouTube.~~ Done 2026-12-03. **The buyer is on YouTube, not on
+   Reels.** Amazon-seller Shorts average 1,213 views; long-form in the niche does ten to twenty
+   times that. This repo assumes reels, so that assumption now needs a decision.
+7. Tear down Chris Rawlings and Prachi Shah via Apify, ~$0.19 each, no vidIQ credits.
 
-**Credit position: 25 left, none renewable until 24 Dec 2026.** `WORKFLOW.md` still claims 150 a
-month. That is stale.
+**Credits: 10 left, none renewable until 24 Dec 2026.**
+
+`WORKFLOW.md` still claims 150 credits a month. That is stale.
 
 Anything learned here about how short form works belongs back in ContentSystemWajdan's
 `craft.md` as well. That file is platform truth and two diverging copies is how it rots.

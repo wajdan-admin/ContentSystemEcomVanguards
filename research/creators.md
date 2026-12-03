@@ -1,151 +1,149 @@
 # EcomVanguards creator list
-**Path D discovery, run 2026-12-03. 20 vidIQ credits, half the usual budget.**
-
-Four outlier searches: two concept, one hook, one format. Instagram and TikTok together, last 30
-days, 10K+ views, 8 results per platform per search. Account discovery was skipped deliberately
-— at 10 credits it costs twice an outlier search and returns handles without post multiples.
-
-**Multiple** below means views against that creator's own median, which is the only number that
-separates a good post from a big account.
+**Path D discovery. First run 2026-12-03 on Instagram/TikTok: failed. Re-run same day on
+YouTube with seller vocabulary: succeeded. 35 vidIQ credits total.**
 
 ---
 
-## Correction, 2026-12-03, added after Wajahat reviewed this file
+## 1. The finding that changes the plan
 
-**The claim below that "the niche is close to empty" is not supported, and the searches that
-produced this file were badly aimed.** Two errors:
+**Talha's audience is on YouTube. It is not on Reels or TikTok.**
 
-1. **Wrong vocabulary.** The queries used business-abstract language — contribution margin,
-   profit per order, money leak. Amazon sellers say ACoS, TACoS, FBA, Seller Central, ASIN,
-   variation, Buy Box, PPC. None of those words appeared in any query, so the engine matched
-   generic business content instead.
-2. **Wrong platform.** All four searches ran on Instagram and TikTok. vidIQ is primarily a
-   YouTube tool, and a $500K-$1M Amazon brand owner researching their own business is far more
-   likely to be on YouTube.
+This was tested, not assumed. The same niche was searched on both platforms with the same
+vocabulary — ACoS, TACoS, PPC, Seller Central, FBA, ASIN variations, Buy Box, return rate.
 
-**The Meta Ad Library pass then found the niche immediately** — see `meta-swipe.md`. Real
-Amazon agencies, advertising to Talha's exact buyer, including **Travis Zigler** and
-**Mina Elias**, both of whom are established Amazon-space creators. The niche is not empty.
-These searches simply did not reach it.
+| Platform | What came back |
+|---|---|
+| **YouTube** | **25 Amazon-seller channels on the first query.** My Amazon Guy, Chris Rawlings, Brandon Young, Adam Heist, Amazon's own Seller University. Agencies, 8-figure sellers, PPC tool companies |
+| **Instagram + TikTok** | Deal-hunters, coupon-stackers, Walmart clearance flippers and side hustlers. In 20 results, **one** was about an Amazon seller problem: a Business Insider explainer on the Buy Box |
 
-**So read everything below as formats and patterns from adjacent niches, which is what it
-honestly is.** It is not a competitor set and it is not an Amazon creator list. A corrected
-pass needs a YouTube search using seller vocabulary, which costs credits and has not been run.
+The jargon was not the problem the second time. The platform is. On Reels, "Amazon" belongs to
+shoppers. On YouTube it belongs to sellers.
 
----
+**This matters because this repo is a reel-scripting system.** The method assumes short vertical
+video. The research says the buyer is watching 10-to-30-minute YouTube videos about their own
+business. That contradiction is for Wajahat to resolve, not for this file to paper over.
 
-## What the original run actually said
+## 2. The realistic ceiling, and it is low
 
-**Nobody in this dataset is doing what EcomVanguards does.** There is no creator explaining Amazon
-listing architecture, variant confusion or refund-driven margin loss to brand owners. Searches
-for it return two things instead: consumers hunting deals, and beginners chasing FBA side
-hustles. Both are the wrong audience and neither is a competitor.
+Every Amazon-seller channel found, measured on Shorts over the last twelve months:
 
-That cuts both ways and it would be dishonest to report only the good half.
-
-- **The opportunity.** The position is unoccupied. Nobody has to be displaced.
-- **The warning.** An empty niche can mean unproven demand. The $500K-$1M Amazon brand owner may
-  simply not be on Reels at scale, and no amount of craft fixes a missing audience.
-
-**What the dataset does prove** is that the *adjacent* subject performs extremely well: margin,
-pricing, and what an owner actually keeps. The highest multiples found were all corrections of
-naive profit maths. That is EcomVanguards' thesis, in other people's niches. The content should
-be built on that subject and let Amazon be the setting rather than the topic.
-
----
-
-## Creators to model
-
-Ranked by multiple. Every one verified on-ICP or structurally transferable.
-
-| Handle | Platform | Multiple | Followers | Why it is here |
+| Channel | Subs | Shorts /yr | **Views per Short** | Long views /yr |
 |---|---|---|---|---|
-| **@rosiethecoach** | TikTok | **718.2x** | 5.7K | [Link](https://www.tiktok.com/@rosiethecoach/video/7708119166716284173). The single biggest multiple found. **Five seconds. Static text. Phone at a concert.** Hook: *"When a cleaning business owner tells me they charge $50/hr, pay their cleaner $25/hr, and make $25/hr profit."* A naive margin correction with no explanation attached. The viewer does the maths |
-| **@onthelaser** | Instagram | **605.2x** | 1.8K | [Link](https://www.instagram.com/reel/Dffimb4Nlyt). *"Things I don't do anymore as an Etsy seller with 20,000+ orders."* Static camera on his hands making leather goods while he narrates. Authority from volume, not from claims. Effort: within an hour |
-| **@toddrumfola** | Instagram | **218.3x** | 1.6K | [Link](https://www.instagram.com/reel/Df7B-eYPwoc). *"$1.4M KEEPS $740K. $5M KEEPS THE SAME."* Money kept beats money made. **This is the EcomVanguards argument, already proven on a 1.6K account** |
-| **@kevintitusphoto** | Instagram | 130.0x | 20.2K | [Link](https://www.instagram.com/reel/DfnafeNoJQE). Pricing maths worked on screen, number by number, to a stated total |
-| **@abir.cfo** | Instagram | 111.5x | 3K | [Link](https://www.instagram.com/reel/DgDFrY-SszO). *"ECOM CFO RATES BEST AD METRICS TO TRACK."* Tier list of ad metrics, bad / good / great. **The ACoS-versus-payout argument has a ready-made format here** |
-| **@markbuildsbrands** | Instagram | 68.6x | 185.1K | [Link](https://www.instagram.com/reel/DfqDrc3xRaU). *"3 sales yesterday, zero today. here's why."* Face over a real dashboard |
-| **@bryanwbowman** | Instagram | 67.0x | 7.4K | [Link](https://www.instagram.com/reel/DgS3fHVyRgX). *"THIS PRODUCT PAGE MAKES $200M A YEAR."* Pulls up a real product page and marks it green tick / red cross |
-| **@smbdealinsider** | Instagram | 55.0x | 30.4K | [Link](https://www.instagram.com/reel/Dfe69B9BH38). *"This business will never sell and here's why."* Public listing on screen, simple maths over the top, verdict. **Surfaced in both the hook and format searches, so the pattern is confirmed rather than a one-off** |
-| **@owner_dot_com** | TikTok | 13.7x | 51.7K | [Link](https://www.tiktok.com/@owner_dot_com/video/7711864928650530062). Broke Owner / Rich Owner split-screen pricing skit. Format worth noting, but it needs acting and Talha is not that |
-| **@atul_mohannyc** | Instagram | 0.9x | 11.9K | [Link](https://www.instagram.com/reel/DgTcJYROQBu). *"Can a $120 sale leave you $85 worse off?"* Below his own median but **2M views**, and the format is the closest match in the dataset to the VSL's three-payments argument: faceless, dark screen, the arithmetic assembling itself one line at a time |
+| @lucadavenport | 25,700 | 8 | **13,018** | 194,425 |
+| @sellermateai | 23,400 | 35 | 3,834 | 445,602 |
+| @vovaeven | 11,500 | 24 | 3,354 | 102,023 |
+| @chris-rawlings | 18,700 | 22 | 2,902 | 659,024 |
+| @ppcwithprachi | 2,350 | 128 | 2,781 | 9,089 |
+| @aihello | 284,000 | 37 | 2,755 | 1,113,551 |
+| @myamazonguy | 62,700 | 232 | 961 | 697,304 |
+| @bilalahmadamazon | 48,700 | 24 | 794 | 37,941 |
+| @amazonsellerssociety | 161,000 | 93 | 750 | 625,576 |
+| @sellonamazonna (Amazon's own) | 38,200 | 156 | 705 | 283,945 |
+| @brandonmyoung | 13,000 | 322 | 662 | 17,836 |
+| @rileybennettamazon | 6,460 | 27 | 537 | 50,829 |
+| @amazingmarketer | 76,400 | 196 | 463 | 247,691 |
 
-## Benchmarks, not models
+**1,304 Shorts across these channels in a year earned 1,581,206 views. That is 1,213 views per
+Short.**
 
-Large accounts that set the ceiling. Do not copy their formats; they work because of existing
-audience, live-event footage or both.
+Amazon's own channel, with 38,200 subscribers, averages 705 views a Short.
 
-| Handle | Followers | Note |
+**Set expectations here and set them now.** A good Amazon-seller Short does four figures, not six.
+The reels in the earlier, mis-aimed version of this file were doing 50K to 700K — but to
+side-hustlers and bargain hunters, who will never book a call. **A thousand views of a $500K-$1M
+Amazon brand owner is worth more than half a million views of people looking for coupons.** The
+metric for this account is calls booked, not plays.
+
+## 3. Creators to model
+
+### The direct competitor
+
+**@myamazonguy — My Amazon Guy.** 62,700 subs, 3,388 videos, last upload yesterday.
+A 400+ client full-service Amazon agency in Atlanta. Publishes 287 long videos and 232 Shorts a
+year, runs twice-weekly live Q&A, and gives away everything.
+**This is the model and the warning.** The model: an agency has built a real audience by
+out-publishing everyone. The warning: 961 views a Short at 62,700 subscribers shows what volume
+alone buys.
+
+### The two growing fastest, which is where to look for what is working now
+
+**@chris-rawlings — Chris Rawlings**, Sophie Society. 18,700 subs.
+**Subscribers +139% in a year. Views +231%. Views +10% in the last 30 days alone.**
+659,024 long-form views a year off only 34 videos, and his 22 Shorts average 2,902.
+The strongest signal in the dataset. Amazon PPC for profit, agency-owner positioning, active.
+
+**@ppcwithprachi — Prachi Shah.** 2,350 subs, Shorts-first, 128 Shorts a year at 2,781 views each.
+**Subs +89.5%, views +102.5% in a year.** 355,944 Short views from a 2,350-subscriber base.
+**The closest working model for what EcomVanguards would actually be doing**: small account,
+high Short volume, Amazon PPC subject, growing fast.
+
+### The positioning to study, word for word
+
+**@adamheist — Adam Heist.** 24,400 subs. Channel description:
+
+> About 8 years selling on Amazon. Thousands of SKUs. And I still catch myself flying blind on
+> decisions that cost six figures... It's not for beginners. It's for people already in the
+> fight. It's for sellers who are already making money and want to stop feeling like they're
+> guessing.
+
+**That is Talha's buyer, written better than the landing page writes them.** Compare to the site's
+*"Have tried agencies, freelancers or tools and still feel nobody gets your product."* Same
+person. Adam's version names the feeling; the site names the history.
+Caveat: the channel is dormant, last upload March 2026. Study the words, not the cadence.
+
+### Worth watching
+
+| Handle | Subs | Note |
 |---|---|---|
-| @hormozi / @ahormozi | 5.3M / 1.9M | Live Q&A split-screen. Needs a stage and an audience |
-| @garyvee | 15.6M | Clip repurposing at scale |
-| @brandonmdawson | 984.1K | Motion-graphic business explainers, high edit cost |
-| @laserweldtx | 7K | Owner talking in his own warehouse. Closest big-account analogue to what Talha could shoot |
+| @brandonmyoung | 13,000 | 8-figure seller, Shorts-first, 322 a year. Volume play, 662 views each |
+| @lucadavenport | 25,700 | Only 8 Shorts but **13,018 views each**, by far the best ratio. Few and careful beats many and cheap |
+| @rileybennettamazon | 6,460 | Explicitly serves "6-8 figure brands". Closest stated ICP to Talha's |
+| @sellonamazonna | 38,200 | **Amazon's own seller channel.** The benchmark nobody can outrank, averaging 705 a Short |
+| @amazonselleruniversity | 240,000 | Amazon's official education channel |
+| @crescentkao | 80,600 | 80K subs and **zero Shorts in a year**. Long-form only, and it works for him |
 
----
+### Tool and agency channels, for competitive context not modelling
 
-## The five patterns worth stealing
+@aihello (284K, PPC automation), @sellermateai, @sellermetrics, @asteroidx, @liazonmarketing.
+Several also appear in `meta-swipe.md` as advertisers.
 
-### 1. The naive margin correction. **Highest-performing pattern found, by a distance**
-@rosiethecoach 718x, @toddrumfola 218x, @atul_mohannyc at 2M views. All three do one thing:
-quote a business owner's confident profit maths, then show what the number really is.
+## 4. What this means for EcomVanguards
 
-It fits EcomVanguards exactly, because it is the VSL's argument:
+1. **The platform assumption needs a decision before any script is written.** The buyer is on
+   YouTube. See `brand.md` open decisions.
+2. **If short form goes ahead anyway, Prachi Shah is the model**, not the 718x reels in the
+   earlier draft. Small account, high volume, real jargon, four-figure views, fast growth.
+3. **Nobody in this roster occupies Talha's position.** They teach PPC, product research and
+   listing optimisation. **Not one leads with returns, variant confusion or margin lost to
+   refunds.** The same gap `meta-swipe.md` found in paid ads is here in organic.
+4. **Volume is not the lever.** My Amazon Guy publishes 519 videos a year for 961 views a Short.
+   Luca Davenport publishes 8 Shorts for 13,018 each. The second is the better trade for an
+   agency with one man's time.
+5. **Long-form is where the views are in this niche.** Chris Rawlings: 659K long views against
+   64K Short views. AiHello: 1.1M against 102K. If the goal is reach among sellers, the format
+   is a 10-minute YouTube video, not a 30-second reel.
 
-> When an Amazon seller tells me their ACoS is 18%, so the account is profitable.
+## 5. What was spent, and what was wasted
 
-Then the three payments. Ad, fee, refund. No pitch required — the maths is the content.
-
-### 2. Tear down a real, public artifact
-@bryanwbowman 67x and @smbdealinsider 55x both pull up something real, mark it up and do
-arithmetic on it. **Tier 1 footage already covers this.** Any Amazon listing is public, so a
-variant-confusion teardown can be shot today, on a stranger's listing, with nobody's permission.
-This is the fastest route from the brand file to a shootable script.
-
-### 3. Authority by volume, stated once and never again
-@onthelaser leads with *"20,000+ orders"* and never defends it. Talha's equivalent is already
-written: **50+ brands, 11 above $1M, four years.** State it in the opening frame, then drop it.
-
-### 4. The metric tier list
-@abir.cfo, 111x, rating ad metrics bad / good / great. The whole EcomVanguards comparison table
-is a tier list waiting to be filmed: ACoS versus what Amazon actually pays out.
-
-### 5. The production floor is lower than anyone believes
-The two biggest multiples in the dataset are a **five-second static text post filmed at a
-concert** and a **fixed camera pointed at a man's hands**. Both tagged "within an hour".
-
-This is `craft.md` principle 5 confirmed in a second niche: production value is inversely
-correlated with performance. It also removes the last excuse for not starting — **the Tier 2
-footage ask is an upgrade, not a prerequisite.**
-
----
-
-## What this changes in the existing files
-
-- **`craft.md` principle 6 (subject beats mechanism): confirmed again.** Money, margin and
-  pricing content carried the dataset. Tutorials and tool demos under-performed against their
-  own creators' medians.
-- **`craft.md` principle 5 (production value): confirmed again**, more strongly than in the
-  original Wajdan dataset.
-- **One new principle is owed to `craft.md`: the naive maths correction as a hook archetype.**
-  Per the README, anything learned about how short form works belongs back in
-  ContentSystemWajdan's `craft.md` too. Not written yet — flagged so it is not lost.
-
-## What was not done, and what it would cost
-
-| Not done | Cost | Worth it? |
+| Search | Credits | Result |
 |---|---|---|
-| Apify teardowns of the top three (@rosiethecoach, @onthelaser, @toddrumfola) | ~$0.19 each, about $0.57 | **Yes.** Apify, not vidIQ. No credits touched |
-| ~~Meta Ad Library pass~~ | Free | **Done 2026-12-03. See `meta-swipe.md`.** It found the niche these searches missed |
-| **YouTube pass using seller vocabulary** (ACoS, FBA, Seller Central, ASIN, Buy Box) | 5-15 credits | **Yes. This is the corrected version of this file** |
-| Instagram and TikTok account discovery | 20 credits | Not yet. Outlier search already surfaced the handles |
-| A second hook pass against the margin subject rather than the Amazon subject | 5 credits | Probably. The Amazon framing is what dragged noise in |
+| 4x Instagram/TikTok outlier, business-abstract vocabulary | 20 | **Wasted.** Wrong words, wrong platform. Produced the withdrawn draft |
+| YouTube channel search, seller vocabulary | 5 | **The roster above.** Worked on the first try |
+| YouTube Shorts outlier search | 5 | **Wasted.** Title-matched the word "seller" and returned street vendors, prank clips and car flippers |
+| Instagram/TikTok outlier, seller vocabulary | 5 | Negative result, and a valuable one: it proved the platform finding |
+| Meta Ad Library | 0 | `meta-swipe.md`. Free, and the first on-niche artifact produced |
 
-## Credit position
+**35 credits spent, 10 left, none renewing until 24 December 2026.**
 
-**20 spent. 25 left, all of it add-on credit that does not refill.** The renewable allowance is
-at **0 of 150** and does not reset until **24 December 2026**.
+Honest accounting: **25 of the 35 produced nothing usable.** The two that worked were the
+YouTube channel search and the free Meta pass. The lesson for `WORKFLOW.md` is that Path D
+should start by establishing which platform the buyer is on, before spending anything on
+outlier searches.
 
-`WORKFLOW.md` assumes 150 free credits a month. That is stale and should be read as **25 until
-Christmas Eve**. Everything recommended above as a next step is free or runs on Apify.
+## 6. Not done
+
+- **Teardowns of Chris Rawlings and Prachi Shah's best performers.** Apify, about $0.19 each, no
+  vidIQ credits. This is the obvious next step and it is nearly free.
+- `vidiq_similar_channels` against My Amazon Guy's channel ID
+  `UClUSEsDS2sdgNJfCcCM_5Uw` would return the full competitor set. 5 credits, and it would use
+  half of what is left.
