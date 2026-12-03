@@ -20,7 +20,8 @@ a guess later.
 | `research/brand.md` | **Filled 2026-12-02** from the landing page, the VSL and Wajahat's brief. Seven open decisions remain |
 | `research/vsl-script.md` | The VSL script, extracted and timestamped. Proof constraints and the brand's own framing |
 | `research/creators.md` | **Rewritten 2026-12-03 from YouTube.** 25 real Amazon-seller channels, the competitor set, and the platform finding |
-| `scripts/batch-01.md` | **Done 2026-12-03.** Five scripts, hooks and bodies from the VSL. All shootable on Tier 1 footage |
+| `scripts/ads-batch-01.md` | **Done 2026-12-03.** Five paid reel ads for cold Meta traffic, plus 4 primary texts, 10 headlines, 10 micro headlines |
+| `scripts/batch-01.md` | Done 2026-12-03. Five organic scripts. **Held** — the channel is paid, and these do not convert as ads |
 | `research/meta-swipe.md` | **Done 2026-12-03.** Free. 12 competitor pages, longest runners, and the finding that the whole category sells ACoS |
 | `research/swipe-file.md` | Does not exist yet. Created on the first reel link |
 
@@ -44,9 +45,10 @@ Nothing about Wajdan's own positioning, proof or clients was copied here.
 6. ~~Re-run creator discovery on YouTube.~~ Done 2026-12-03. **The buyer is on YouTube, not on
    Reels.** Amazon-seller Shorts average 1,213 views; long-form in the niche does ten to twenty
    times that. This repo assumes reels, so that assumption now needs a decision.
-7. **Build the Three Checks PDF.** Five scripts are written and every keyword CTA is blocked
-   until it exists.
-8. Tear down Chris Rawlings and Prachi Shah via Apify, ~$0.19 each, no vidIQ credits.
+7. **Shoot the paid ads.** Start with Ad 2 and Ad 4 in `scripts/ads-batch-01.md`. Both are
+   single-take Tier 1, no new footage needed.
+8. Confirm whether Tommaso can be named in a **paid** ad, not just organically.
+9. The Three Checks PDF is no longer blocking. It matters only if organic is run.
 
 **Credits: 10 left, none renewable until 24 Dec 2026.**
 

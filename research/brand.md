@@ -97,7 +97,15 @@ with a $500K+ threshold and a four-way disqualifier list. Reels reach people at 
 funnel. Sending cold short-form traffic straight to `/apply` converts badly, and the page gets
 blamed for it.
 
-**Decision: reels do not point at `/apply`. They point at a lead magnet called The Three Checks.**
+**Superseded 2026-12-03 for paid traffic.** The channel is now paid reel ads into the VSL page,
+and that page was always built for bought traffic: VSL above the fold, a $500K threshold and a
+disqualifier list. A cold ad that qualifies in its first two seconds sends exactly the traffic
+that page expects, so **paid ads point at the VSL page and `/apply`, not at a lead magnet.**
+The Three Checks remains the right answer for organic, if organic is ever run, and the reasoning
+below still holds for that case.
+
+**Original decision, kept for the organic case: reels do not point at `/apply`. They point at a
+lead magnet called The Three Checks.**
 
 The page already gives the thing away and never packages it. Under "CHECK THESE TODAY" it lists
 three diagnostics an owner can run alone, and says *"You don't need a call for any of this."*
@@ -245,20 +253,12 @@ Scripts are written against Tier 1 and marked where a Tier 2 clip would upgrade 
 
 ## Open decisions
 
-1. **Platform. Added 2026-12-03 and now the most important question in this file.**
-   Discovery found Talha's buyer on **YouTube**, not on Reels or TikTok. 25 Amazon-seller
-   channels on the first YouTube query; the same search on Instagram and TikTok returned
-   coupon-stackers and Walmart flippers. Amazon-seller Shorts average **1,213 views**, and
-   long-form in the niche does ten to twenty times that.
-   **This repo is a reel-scripting system, and the research says the buyer watches long YouTube
-   videos.** Decide: short form anyway, YouTube long-form, or both. Everything downstream
-   changes with the answer. See `creators.md` section 1.
-2. **Recording cadence.** How often is Talha willing to sit down and film. He is confirmed as the
+1. **Recording cadence.** How often is Talha willing to sit down and film. He is confirmed as the
    face and the approver; what is not confirmed is frequency. This is now the only unknown that
    can stall the system, because the whole plan rests on one man showing up.
-3. **Social handles.** Deferred by Wajahat 2026-12-03 as not needed yet. Required before the
+2. **Social handles.** Deferred by Wajahat 2026-12-03 as not needed yet. Required before the
    first post, not before scripting.
-4. **Tier 2 footage.** The four captures listed under Production constraints. An ask, not a
+3. **Tier 2 footage.** The four captures listed under Production constraints. An ask, not a
    blocker.
 
 ### Closed
@@ -271,7 +271,8 @@ Scripts are written against Tier 1 and marked where a Tier 2 clip would upgrade 
 | Who approves a script | **Talha** | 2026-12-03 |
 | Brand account or personal | **Talha's personal account.** Reasoning under Who they are | 2026-12-03 |
 | Where cold reel traffic lands | **The Three Checks lead magnet**, not `/apply`. Reasoning under Where traffic goes | 2026-12-03 |
-| Is the case study brand Tommaso Cycling | **Yes, and it may be named** | 2026-12-03 |
+| Is the case study brand Tommaso Cycling | **Yes, and it may be named.** Cleared for organic; naming them in a *paid* ad is still an open question | 2026-12-03 |
+| Platform and channel | **Paid reel ads into the VSL page.** Not organic-first, not YouTube long-form. Discovery found the buyer on YouTube, but long-form is not doable, so that finding is recorded and set aside | 2026-12-03 |
 
 ## What to build before the first reel
 
