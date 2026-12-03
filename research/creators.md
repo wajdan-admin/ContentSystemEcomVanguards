@@ -10,11 +10,33 @@ separates a good post from a big account.
 
 ---
 
-## Read this before the table
+## Correction, 2026-12-03, added after Wajahat reviewed this file
 
-**The niche is close to empty on short-form, and that is the finding.**
+**The claim below that "the niche is close to empty" is not supported, and the searches that
+produced this file were badly aimed.** Two errors:
 
-Nobody in this dataset is doing what EcomVanguards does. There is no creator explaining Amazon
+1. **Wrong vocabulary.** The queries used business-abstract language — contribution margin,
+   profit per order, money leak. Amazon sellers say ACoS, TACoS, FBA, Seller Central, ASIN,
+   variation, Buy Box, PPC. None of those words appeared in any query, so the engine matched
+   generic business content instead.
+2. **Wrong platform.** All four searches ran on Instagram and TikTok. vidIQ is primarily a
+   YouTube tool, and a $500K-$1M Amazon brand owner researching their own business is far more
+   likely to be on YouTube.
+
+**The Meta Ad Library pass then found the niche immediately** — see `meta-swipe.md`. Real
+Amazon agencies, advertising to Talha's exact buyer, including **Travis Zigler** and
+**Mina Elias**, both of whom are established Amazon-space creators. The niche is not empty.
+These searches simply did not reach it.
+
+**So read everything below as formats and patterns from adjacent niches, which is what it
+honestly is.** It is not a competitor set and it is not an Amazon creator list. A corrected
+pass needs a YouTube search using seller vocabulary, which costs credits and has not been run.
+
+---
+
+## What the original run actually said
+
+**Nobody in this dataset is doing what EcomVanguards does.** There is no creator explaining Amazon
 listing architecture, variant confusion or refund-driven margin loss to brand owners. Searches
 for it return two things instead: consumers hunting deals, and beginners chasing FBA side
 hustles. Both are the wrong audience and neither is a competitor.
@@ -115,7 +137,8 @@ footage ask is an upgrade, not a prerequisite.**
 | Not done | Cost | Worth it? |
 |---|---|---|
 | Apify teardowns of the top three (@rosiethecoach, @onthelaser, @toddrumfola) | ~$0.19 each, about $0.57 | **Yes.** Apify, not vidIQ. No credits touched |
-| Meta Ad Library pass on Amazon-agency competitors | Free, unlimited | **Yes, do this next.** Paid headlines from agencies chasing the same buyer |
+| ~~Meta Ad Library pass~~ | Free | **Done 2026-12-03. See `meta-swipe.md`.** It found the niche these searches missed |
+| **YouTube pass using seller vocabulary** (ACoS, FBA, Seller Central, ASIN, Buy Box) | 5-15 credits | **Yes. This is the corrected version of this file** |
 | Instagram and TikTok account discovery | 20 credits | Not yet. Outlier search already surfaced the handles |
 | A second hook pass against the margin subject rather than the Amazon subject | 5 credits | Probably. The Amazon framing is what dragged noise in |
 

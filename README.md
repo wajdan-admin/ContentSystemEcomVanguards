@@ -19,7 +19,8 @@ a guess later.
 | `research/formats.md` | Carried over. Format mechanics, length findings, hook patterns |
 | `research/brand.md` | **Filled 2026-12-02** from the landing page, the VSL and Wajahat's brief. Seven open decisions remain |
 | `research/vsl-script.md` | The VSL script, extracted and timestamped. Proof constraints and the brand's own framing |
-| `research/creators.md` | **Done 2026-12-03.** Path D on 20 credits. 10 creators to model, 4 benchmarks, 5 transferable patterns |
+| `research/creators.md` | **Done 2026-12-03, with a correction at the top.** Adjacent-niche formats, not an Amazon creator list. The searches were mis-aimed |
+| `research/meta-swipe.md` | **Done 2026-12-03.** Free. 12 competitor pages, longest runners, and the finding that the whole category sells ACoS |
 | `research/swipe-file.md` | Does not exist yet. Created on the first reel link |
 
 Nothing about Wajdan's own positioning, proof or clients was copied here.
@@ -37,7 +38,10 @@ Nothing about Wajdan's own positioning, proof or clients was copied here.
 4. ~~Run Path D discovery.~~ Done 2026-12-03 on 20 credits, not 40. See `research/creators.md`.
    Headline finding: **nobody is serving this niche on short form**, but margin-and-what-you-keep
    content is the highest-performing adjacent subject, which is EcomVanguards' own thesis.
-5. Meta Ad Library pass on their competitors. Free and unlimited. **Do this next.**
+5. ~~Meta Ad Library pass.~~ Done 2026-12-03, free. **The category all sells ACoS; nobody runs
+   the returns-and-refunds angle.** That is the open position.
+6. Re-run creator discovery on **YouTube using seller vocabulary**. The Instagram/TikTok pass
+   missed the niche.
 
 **Credit position: 25 left, none renewable until 24 Dec 2026.** `WORKFLOW.md` still claims 150 a
 month. That is stale.
