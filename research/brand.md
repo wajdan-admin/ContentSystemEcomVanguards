@@ -61,7 +61,24 @@ no autocue stiffness. Slight non-native phrasing, which reads as credible rather
 problem. **OPEN: confirm Talha is willing to record regularly, and at what cadence.** This sets
 the ceiling on every format choice, so it is the highest-value unknown in this file.
 
-**Who approves.** **OPEN.** Presumably Talha, possibly via Wajahat. Needs one name.
+**Who approves.** **Talha.** Confirmed 2026-12-03. He is both the face and the approver, so a
+script he will not say is a script that dies. Write for his mouth, not for the brand's.
+
+**Which account. Decided 2026-12-03: Talha's personal account, not an EcomVanguards brand
+account.** Every piece of evidence points the same way and none points the other:
+
+- The site is built around one named man. *"I'M TALHA. I'm a veteran."* The story is his.
+- Every testimonial is to him personally, not to a company. Five anonymous Upwork reviews of
+  *his* work, an endorsement to him, and his own Top Rated Plus profile used as proof.
+- The comparison table sells **"one accountable person, start to finish"** against an agency's
+  "a few people on different parts". A brand account contradicts the differentiator in the copy.
+- The VSL is a single man talking to camera for 3:42. That is the asset, and it is a person.
+- `craft.md` principle 5: polished reads as an advertisement. A brand account is a polish tax
+  paid before the first word.
+
+The one argument for a brand account is handover, if Talha ever stops recording. That is a real
+risk and it is the cost of this decision, accepted knowingly: **the content system depends on one
+man continuing to show up.**
 
 ## Where traffic goes
 
@@ -70,20 +87,37 @@ the ceiling on every format choice, so it is the highest-value unknown in this f
 | `ecomvanguards.com` | Cold, qualified: US sports/cycling/apparel sellers $500K-$1M+ on Amazon | Default destination for anything that pre-qualifies |
 | `ecomvanguards.com/apply` | Same, but call-ready | **Every CTA button on the site points here.** Direct booking link |
 | The VSL, on the homepage | Cold traffic that needs the mechanism explained before booking | The page is built to feed this. "Watch this first" |
-| Social accounts | — | **OPEN: no Instagram, LinkedIn, YouTube or TikTok link appears anywhere on the site.** Need the handles, or confirmation that the account does not exist yet |
+| **The Three Checks** (to build) | Cold reel traffic. Not yet qualified | **The default CTA for every reel.** See below |
+| Social accounts | — | Deferred 2026-12-03, not needed yet. Handles to be supplied before the first post |
 
-**The mismatch to watch.** There is no social presence linked from the site at all, which means
-the content system is building the audience from zero rather than redirecting one that exists.
-That is cleaner than the usual mismatch, but it has a consequence worth naming early: **the page
-is built for traffic that is already qualified.** It opens with a $500K+ threshold and a four-way
-disqualifier list. Reels reach people at the top of the funnel. Sending cold short-form traffic
-straight to `/apply` will convert badly, and the page will get blamed for it.
+**The mismatch, and the decision taken 2026-12-03.** There is no social presence linked from the
+site, so the content system builds an audience from zero rather than redirecting one. Clean, but
+it exposes a real problem: **the site is built for traffic that is already qualified.** It opens
+with a $500K+ threshold and a four-way disqualifier list. Reels reach people at the top of the
+funnel. Sending cold short-form traffic straight to `/apply` converts badly, and the page gets
+blamed for it.
 
-**OPEN: is there a softer destination?** A lead magnet, a teardown offer, a newsletter. The page
-already hands out three free diagnostics under "CHECK THESE TODAY" (return reasons, search terms,
-Buy Box) and says *"You don't need a call for any of this."* That is a lead magnet with no
-container around it, and `craft.md` principle 4 says a keyword CTA is the highest-leverage line
-in a reel but only when there is something real to send.
+**Decision: reels do not point at `/apply`. They point at a lead magnet called The Three Checks.**
+
+The page already gives the thing away and never packages it. Under "CHECK THESE TODAY" it lists
+three diagnostics an owner can run alone, and says *"You don't need a call for any of this."*
+
+1. Sort your returns by reason for your top seller. What are the top three?
+2. Which search terms cost you the most last month without a single sale?
+3. Open your top listing in a private window. Who owns the Buy Box?
+
+That is a lead magnet with no container around it. Put it in a one-page PDF, each check with
+where to click and how to read the result, and it becomes the comment-keyword CTA that
+`craft.md` principle 4 demands — a keyword CTA is the highest-leverage line in a reel, **but
+only when there is something real to send.** Promising a document that does not exist burns the
+warmest viewers in the audience, so this gets built before the first reel ships.
+
+It also qualifies people for free. An owner who runs the three checks and finds "does not fit"
+at the top of their return report has diagnosed themselves, and arrives at `/apply` already
+believing the premise. That is the whole argument of the VSL, performed by the viewer instead of
+claimed by the seller.
+
+**Funnel: reel → comment keyword → The Three Checks PDF → `/apply` for those who qualify.**
 
 ## What they actually sell
 
@@ -123,14 +157,14 @@ does not exist, use a round parable number and make it obviously a model.
 
 | Proof | The exact constraint |
 |---|---|
-| **US cycling brand case study.** Ad spend -58% ($186K → $79K). Amazon payout +21% ($427K → $517K). Organic share of units 31.5% → 53.3%. Organic units held 4,681 → 4,983 | May-Aug 2026 vs May-Aug 2025. Work started Jan 2026. Source: the brand's monthly Amazon P&L, May 2025 to 11 Oct 2026. **The brand is not named on the site and must not be named in content without approval.** Three disclaimers travel with these figures and must travel with them in a reel too, see below |
+| **Tommaso Cycling case study.** Ad spend -58% ($186K → $79K). Amazon payout +21% ($427K → $517K). Organic share of units 31.5% → 53.3%. Organic units held 4,681 → 4,983 | May-Aug 2026 vs May-Aug 2025. Work started Jan 2026. Source: the brand's monthly Amazon P&L, May 2025 to 11 Oct 2026. **Confirmed 2026-12-03: the unnamed "US cycling brand" on the site IS Tommaso Cycling, and it may be named in content.** The site keeps the name and the numbers apart; content joins them. That rests on Wajahat's word, so if Tommaso ever objects the numbers revert to unattributed. Three disclaimers travel with these figures and must travel with them in a reel too, see below |
 | **The same brand's sales fell 17% in the period** | **This must be stated whenever the other numbers are.** The page states it. Omitting it turns a money-kept story into a growth claim, which is false |
 | **"Payout" definition** | Payout is what Amazon paid after its fees, refunds and ad spend. **It is before product cost and it is not profit.** Required alongside the $427K → $517K figure |
 | **Hundreds of Amazon support cases taken to zero** | From the VSL, same cycling brand. Not on the page. Safe to use, no number attached beyond "hundreds" |
 | **30 parent listings, 700 SKUs** | From the VSL. Describes the scale of the cycling brand's catalog |
 | **50+ Amazon brands optimised in 4 years, 11 above $1M** | On the page and in the VSL. Safe |
 | **5.0 on Upwork, 100% Job Success, Top Rated Plus, $80K+ earnings, 4,421 hours** | Screenshot of Talha's own Upwork profile. **Note: his profile, not a client review.** Do not present as a testimonial |
-| **Michael Eddy, Tommaso Cycling** — *"They're not going to promise you something they can't deliver. There is no magic bullet out there."* | **The only named client on the entire site.** Client of two years. Video testimonial exists and is on the page, so it can be shown on screen. The highest-value proof asset the brand has |
+| **Michael Eddy, Tommaso Cycling** — *"They're not going to promise you something they can't deliver. There is no magic bullet out there."* | **The only named client on the entire site, and now confirmed as the case study brand.** Client of two years. Video testimonial is on the page, so it can be shown on screen. **This is the single most valuable asset the brand owns**, because the named face, the two-year relationship, the on-camera quote and the -58% / +21% numbers are all one company. Name, face, voice and proof in one story |
 | **Sara L., Director of Marketing** — endorsement, Jan 2025 | First name and initial only, no company. Use as given, do not expand |
 | **4 anonymous Upwork reviews** (Adbadger campaign realignment; Amazon PPC specialist; campaign migration; ads account manager over a year) | All 5.0, all screenshots, **no reviewer names or companies published.** Keep them anonymous in content |
 | **Amazon Ads Challenger Award 2023** | "Core team member". Must carry that qualifier; he was not the sole recipient |
@@ -180,23 +214,62 @@ is a mechanism business, so this brand lives or dies on the archive:
 - The P&L view behind the case study
 - Buy Box checks in a private window
 
-**OPEN, and this is the single highest-value question in the file: what can actually be screen
-recorded from a live account, and with whose permission?** Blurred or anonymised is fine. Without
-this, content falls back to talking head over stock, which is exactly the format that has already
-failed on Wajdan's own account.
+**Decision taken 2026-12-03, because this cannot be allowed to block production.** What sits
+inside a live Amazon account is not knowable from outside, so the archive is split in two and
+scripting proceeds on the half that is certain.
+
+**Tier 1, available today, no permission needed.** Enough to script and ship the first batch:
+
+- The landing page's own motion graphics: the search-bar mock typing *shoes that fit my X bike*,
+  the two-riders diagram, the SKU profit-index list, the 90-day timeline, the comparison table
+- The VSL's existing b-roll and the whole 3:42 of Talha on camera, already cut and captioned
+- The Michael Eddy testimonial video
+- Six proof screenshots and the Amazon Ads Challenger 2023 award
+- Public Amazon: any listing, any search result, any Buy Box check in a private window. The
+  three diagnostics under "CHECK THESE TODAY" are all performable on a stranger's listing
+
+Tier 1 alone covers the whole of The Three Checks and most of the mechanism story, because the
+mechanism is about what the *buyer* sees, and what the buyer sees is public.
+
+**Tier 2, one consolidated ask to Talha.** Anonymised or blurred is fine, and each is a
+30-second capture:
+
+1. A return report sorted by reason, "does not fit" at the top
+2. A search term report with spend and zero sales
+3. Before and after of one split listing
+4. The P&L view behind the -58% / +21% figures
+
+Tier 2 is what turns a good reel into an unanswerable one, per `craft.md` principle 9: the words
+should be captions on evidence, not the thing making the claim. **It is an ask, not a blocker.**
+Scripts are written against Tier 1 and marked where a Tier 2 clip would upgrade the shot.
 
 ## Open decisions
 
-1. **Brand account or Talha's personal account.** The page is built around one named person, a
-   veteran with a story, and the testimonials are to him personally. The evidence points hard at
-   a personal account. Not yet decided.
-2. **Which account, and does it exist?** No social link appears anywhere on the site. Need
-   handles or confirmation of a standing start.
-3. **The destination problem.** `/apply` is a qualified-traffic page with a $500K threshold on
-   it. Cold reel traffic needs something softer first. Decide what, before scripts are written.
-4. **Who approves a script.** One name.
-5. **Recording cadence.** How often is Talha willing to sit down and film.
-6. **Can the cycling brand be named?** Tommaso Cycling is named as a two-year client in the
-   testimonial, and the case study describes an unnamed "US cycling brand". If these are the same
-   company, the case study could be attributed, which would make it far stronger. If they are
-   different, keep them apart. **Do not assume.**
+Six of the original seven are closed. What remains:
+
+1. **Recording cadence.** How often is Talha willing to sit down and film. He is confirmed as the
+   face and the approver; what is not confirmed is frequency. This is now the only unknown that
+   can stall the system, because the whole plan rests on one man showing up.
+2. **Social handles.** Deferred by Wajahat 2026-12-03 as not needed yet. Required before the
+   first post, not before scripting.
+3. **Tier 2 footage.** The four captures listed under Production constraints. An ask, not a
+   blocker.
+
+### Closed
+
+| Decision | Resolution | When |
+|---|---|---|
+| Store owners or their customers | **Store owners.** US sports, cycling and apparel brands on Amazon, $500K-$1M+ | 2026-12-02 |
+| VSL or page as source of truth | **VSL wins on any conflict.** Page true where it does not contradict | 2026-12-03 |
+| Length of the free call | **15 minutes**, per the VSL. Page says 20 and needs correcting at source | 2026-12-03 |
+| Who approves a script | **Talha** | 2026-12-03 |
+| Brand account or personal | **Talha's personal account.** Reasoning under Who they are | 2026-12-03 |
+| Where cold reel traffic lands | **The Three Checks lead magnet**, not `/apply`. Reasoning under Where traffic goes | 2026-12-03 |
+| Is the case study brand Tommaso Cycling | **Yes, and it may be named** | 2026-12-03 |
+
+## What to build before the first reel
+
+1. **The Three Checks, as a one-page PDF.** It is the CTA for every reel. Nothing ships until it
+   exists, because a keyword CTA that sends nothing burns the warmest part of the audience.
+2. **Send Talha the Tier 2 footage list.** Four captures, 30 seconds each, anonymised is fine.
+3. **Get the page corrected to 15 minutes**, or accept that reels and the booking page disagree.

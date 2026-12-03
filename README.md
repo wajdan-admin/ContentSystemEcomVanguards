@@ -28,11 +28,14 @@ Nothing about Wajdan's own positioning, proof or clients was copied here.
 
 1. ~~Fill in `research/brand.md`.~~ Done 2026-12-02. **The audience is store owners**: US sports,
    cycling and apparel brands on Amazon doing $500K-$1M+. Not their end customers.
-2. Close the open decisions at the foot of `brand.md`. The two that block real work are what can
-   be **screen recorded** from a live Amazon account, and where cold reel traffic should land,
-   since `/apply` is built for already-qualified traffic.
-3. Run Path D discovery from `WORKFLOW.md` for that niche. About 40 vidIQ credits.
-4. Meta Ad Library pass on their competitors. Free and unlimited.
+2. ~~Close the open decisions.~~ Six of seven closed 2026-12-03. Posts from **Talha's personal
+   account**, he approves, cold traffic goes to a **Three Checks** lead magnet rather than
+   `/apply`, and the case study brand is **Tommaso Cycling** and may be named. Only recording
+   cadence is still unknown.
+3. **Build The Three Checks one-page PDF.** It is the CTA for every reel and nothing ships
+   without it.
+4. Run Path D discovery from `WORKFLOW.md` for that niche. About 40 vidIQ credits.
+5. Meta Ad Library pass on their competitors. Free and unlimited.
 
 Anything learned here about how short form works belongs back in ContentSystemWajdan's
 `craft.md` as well. That file is platform truth and two diverging copies is how it rots.
