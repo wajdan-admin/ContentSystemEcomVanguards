@@ -1,8 +1,37 @@
 # EcomVanguards: the brand truth
 
-**Filled 2026-12-02** from the landing page (ecomvanguards.com), the VSL, and Wajahat's brief.
-Every script, every creator judgement and every format choice is measured against this file.
-Sections still open are marked **OPEN** rather than guessed.
+**Filled 2026-12-02**, source precedence set 2026-12-03, from the landing page
+(ecomvanguards.com), the VSL, and Wajahat's brief. Every script, every creator judgement and
+every format choice is measured against this file. Sections still open are marked **OPEN**
+rather than guessed.
+
+---
+
+## Source precedence
+
+**Ruled by Wajahat, 2026-12-03.**
+
+1. **The VSL is the source of truth.** Everything in it is kept.
+2. **The landing page is also true.** Everything on it stands unless it contradicts the VSL.
+3. **Where the two conflict, the VSL wins.**
+
+The VSL is Talha speaking unscripted about his own business. The page is copy written around it.
+When they disagree, the man is right and the copy is wrong.
+
+**What this rule has already settled:**
+
+| Conflict | Page says | VSL says | In force |
+|---|---|---|---|
+| Length of the free call | 20 minutes, in all six places including every button | *"book a free 15 minute call"* | **15 minutes** |
+
+That is the only outright contradiction between the two. Everywhere else the VSL adds detail the
+page omits rather than disputing it: the cycling brand is **a million dollar brand**, its catalog
+was **30 parent listings and 700 SKUs**, and the engagement **took hundreds of Amazon support
+cases down to zero**. All three are kept.
+
+**One practical consequence to deal with at source.** Content now promises a 15 minute call and
+the booking page still says 20 in six places. A viewer who acts on a reel lands on a page that
+contradicts it. The fix belongs on the page, not in the scripts.
 
 ---
 
@@ -167,10 +196,7 @@ failed on Wajdan's own account.
    it. Cold reel traffic needs something softer first. Decide what, before scripts are written.
 4. **Who approves a script.** One name.
 5. **Recording cadence.** How often is Talha willing to sit down and film.
-6. **The 15 vs 20 minute conflict.** The VSL says *"book a free 15 minute call"*. The page says
-   **20 minutes** in all six places it is mentioned, including every button. One is wrong. Until
-   it is fixed at source, content says 20 minutes, matching the page traffic lands on.
-7. **Can the cycling brand be named?** Tommaso Cycling is named as a two-year client in the
+6. **Can the cycling brand be named?** Tommaso Cycling is named as a two-year client in the
    testimonial, and the case study describes an unnamed "US cycling brand". If these are the same
    company, the case study could be attributed, which would make it far stronger. If they are
    different, keep them apart. **Do not assume.**

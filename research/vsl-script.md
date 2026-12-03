@@ -121,9 +121,14 @@ Kept here because the page copy says what EcomVanguards sells. The VSL says what
    blaming them. This is the empathy move and it is reusable in almost every reel.
 5. **Scale, stated concretely: 30 parent listings, 700 SKUs.**
 
-## One conflict to resolve
+## The one conflict with the page, and how it was settled
 
-The VSL says **"book a free 15 minute call"**. The page says **20-minute call**, four times,
-including on both buttons. One of them is wrong and it should be fixed at source, not papered
-over in content. Until it is settled, scripts say **20 minutes**, matching the page the traffic
-actually lands on.
+The VSL says **"book a free 15 minute call"**. The page says **20 minutes** in all six places it
+appears, including every button.
+
+**Settled by Wajahat 2026-12-03: the VSL wins. Content says 15 minutes.** The standing rule is
+that the VSL is the source of truth, the page is true where it does not contradict the VSL, and
+on any conflict the VSL is taken. See Source precedence in `brand.md`.
+
+The page should be corrected to 15 to match, otherwise a reel promising 15 minutes sends the
+viewer to a page promising 20. That is a fix at source, not something to paper over in a script.
