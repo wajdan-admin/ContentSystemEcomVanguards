@@ -19,7 +19,7 @@ a guess later.
 | `research/formats.md` | Carried over. Format mechanics, length findings, hook patterns |
 | `research/brand.md` | **Filled 2026-12-02** from the landing page, the VSL and Wajahat's brief. Seven open decisions remain |
 | `research/vsl-script.md` | The VSL script, extracted and timestamped. Proof constraints and the brand's own framing |
-| `research/creators.md` | Does not exist yet. Produced by Path D discovery |
+| `research/creators.md` | **Done 2026-12-03.** Path D on 20 credits. 10 creators to model, 4 benchmarks, 5 transferable patterns |
 | `research/swipe-file.md` | Does not exist yet. Created on the first reel link |
 
 Nothing about Wajdan's own positioning, proof or clients was copied here.
@@ -34,8 +34,13 @@ Nothing about Wajdan's own positioning, proof or clients was copied here.
    cadence is still unknown.
 3. **Build The Three Checks one-page PDF.** It is the CTA for every reel and nothing ships
    without it.
-4. Run Path D discovery from `WORKFLOW.md` for that niche. About 40 vidIQ credits.
-5. Meta Ad Library pass on their competitors. Free and unlimited.
+4. ~~Run Path D discovery.~~ Done 2026-12-03 on 20 credits, not 40. See `research/creators.md`.
+   Headline finding: **nobody is serving this niche on short form**, but margin-and-what-you-keep
+   content is the highest-performing adjacent subject, which is EcomVanguards' own thesis.
+5. Meta Ad Library pass on their competitors. Free and unlimited. **Do this next.**
+
+**Credit position: 25 left, none renewable until 24 Dec 2026.** `WORKFLOW.md` still claims 150 a
+month. That is stale.
 
 Anything learned here about how short form works belongs back in ContentSystemWajdan's
 `craft.md` as well. That file is platform truth and two diverging copies is how it rots.
