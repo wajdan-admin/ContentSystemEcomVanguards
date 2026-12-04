@@ -165,7 +165,7 @@ does not exist, use a round parable number and make it obviously a model.
 
 | Proof | The exact constraint |
 |---|---|
-| **Tommaso Cycling case study.** Ad spend -58% ($186K → $79K). Amazon payout +21% ($427K → $517K). Organic share of units 31.5% → 53.3%. Organic units held 4,681 → 4,983 | May-Aug 2026 vs May-Aug 2025. Work started Jan 2026. Source: the brand's monthly Amazon P&L, May 2025 to 11 Oct 2026. **Confirmed 2026-12-03: the unnamed "US cycling brand" on the site IS Tommaso Cycling, and it may be named in content.** The site keeps the name and the numbers apart; content joins them. That rests on Wajahat's word, so if Tommaso ever objects the numbers revert to unattributed. Three disclaimers travel with these figures and must travel with them in a reel too, see below |
+| **Tommaso Cycling case study.** Ad spend -58% ($186K → $79K). Amazon payout +21% ($427K → $517K). Organic share of units 31.5% → 53.3%. Organic units held 4,681 → 4,983 | May-Aug 2026 vs May-Aug 2025. Work started Jan 2026. Source: the brand's monthly Amazon P&L, May 2025 to 11 Oct 2026. **Confirmed 2026-12-03: the unnamed "US cycling brand" on the site IS Tommaso Cycling, and it may be named in content. Cleared for paid advertising too, Wajahat 2026-12-04.** The site keeps the name and the numbers apart; content joins them. That rests on Wajahat's word, so if Tommaso ever objects the numbers revert to unattributed. Three disclaimers travel with these figures and must travel with them in a reel too, see below |
 | **The same brand's sales fell 17% in the period** | **This must be stated whenever the other numbers are.** The page states it. Omitting it turns a money-kept story into a growth claim, which is false |
 | **"Payout" definition** | Payout is what Amazon paid after its fees, refunds and ad spend. **It is before product cost and it is not profit.** Required alongside the $427K → $517K figure |
 | **Hundreds of Amazon support cases taken to zero** | From the VSL, same cycling brand. Not on the page. Safe to use, no number attached beyond "hundreds" |
@@ -271,7 +271,7 @@ Scripts are written against Tier 1 and marked where a Tier 2 clip would upgrade 
 | Who approves a script | **Talha** | 2026-12-03 |
 | Brand account or personal | **Talha's personal account.** Reasoning under Who they are | 2026-12-03 |
 | Where cold reel traffic lands | **The Three Checks lead magnet**, not `/apply`. Reasoning under Where traffic goes | 2026-12-03 |
-| Is the case study brand Tommaso Cycling | **Yes, and it may be named.** Cleared for organic; naming them in a *paid* ad is still an open question | 2026-12-03 |
+| Is the case study brand Tommaso Cycling | **Yes, and it may be named, in organic and in paid.** Paid clearance given by Wajahat 2026-12-04 | 2026-12-03 / 04 |
 | Platform and channel | **Paid reel ads into the VSL page.** Not organic-first, not YouTube long-form. Discovery found the buyer on YouTube, but long-form is not doable, so that finding is recorded and set aside | 2026-12-03 |
 
 ## What to build before the first reel

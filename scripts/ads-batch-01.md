@@ -305,7 +305,10 @@ is on the page; his "no magic bullet" line is the strongest closer if a 60-secon
 Pair each ad with the primary text of the same angle. Do not run two variations that say the
 same thing in different words.
 
-**Open question for Wajahat:** is Ad 5 cleared to run as **paid** with Tommaso named? Naming a
-client in organic content and naming them in an ad are different conversations, and the page
-itself keeps the name and the numbers apart. `brand.md` records the clearance as resting on your
-word.
+**Tommaso clearance: given.** Wajahat confirmed 2026-12-04 that Ad 5 may run as paid with
+Tommaso Cycling named. All five ads are cleared to produce.
+
+The on-screen disclaimers on Ad 5 are not part of that clearance and are not negotiable. They
+are a Meta substantiation requirement as much as an honesty one: the period, the payout
+definition, the brand's own 17% fall, and "one client, results vary". Run the ad without them
+and the claim is unsupported.
