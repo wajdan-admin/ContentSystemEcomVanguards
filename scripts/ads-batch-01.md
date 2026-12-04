@@ -63,7 +63,7 @@ screen, every time.
 | 0:12-0:20 | Here's what hides it. Your ACoS never saw that refund. It lands in another report, weeks later. | ACoS CANNOT SEE THE REFUND |
 | 0:20-0:28 | So the ad numbers look fine and the payout doesn't. That's not an ads problem. | — |
 | 0:28-0:34 | It's a returns problem, and it starts on the page the ad paid for. | — |
-| 0:34-0:38 | Fifteen minutes, free. Bring your return report. If I can't help, I'll say so. | FREE 15-MINUTE CALL |
+| 0:34-0:38 | Fifteen to twenty minutes, free. Bring your return report. If I can't help, I'll say so. | FREE 15-20 MINUTE CALL |
 
 **Shots, Tier 1 only:** Talha to camera for the hook and close. The landing page's three-payment
 graphic for the middle. Any public Amazon listing as b-roll.
@@ -87,7 +87,7 @@ returns. ~35 seconds.**
 | 0:05-0:12 | Go and check. It's still in there. Every agency in this category sells you a lower ACoS. | — |
 | 0:12-0:20 | Lower ACoS. Hit your ACoS target. Same ACoS or you don't pay. Every one of those moves a number that can't see your refunds. | THE CATEGORY SELLS ACoS |
 | 0:20-0:30 | I don't start with the ads. I start with the buyer. What confuses them, then the page, then the campaigns. | STARTS WITH: THE BUYER |
-| 0:30-0:35 | Fifteen minutes, free. I'll show you where it's leaking. | FREE 15-MINUTE CALL |
+| 0:30-0:35 | Fifteen to twenty minutes, free. I'll show you where it's leaking. | FREE 15-20 MINUTE CALL |
 
 **Shots:** Talha to camera, cut with the comparison table from the page. **Do not name any
 agency on camera.** The category headlines are real and currently running (`meta-swipe.md`), but
@@ -115,7 +115,7 @@ account in under a minute, and it is behaviour, not an attribute, so it clears M
 | 0:05-0:12 | But that's the only question the buyer has. They can't ask it, so the listing has to answer it first. | — |
 | 0:12-0:22 | Two riders click the same ad. One buys the right shoe. One sends it back. Same page, same spend. | two-riders diagram |
 | 0:22-0:32 | Now put thirty parent listings behind that. Seven hundred SKUs. All built when adding a model was the right call. | 30 LISTINGS / 700 SKUs |
-| 0:32-0:40 | The search term didn't fail you. The page did. Fifteen minutes, free, and we'll look at yours. | FREE 15-MINUTE CALL |
+| 0:32-0:40 | The search term didn't fail you. The page did. Fifteen to twenty minutes, free, and we'll look at yours. | FREE 15-20 MINUTE CALL |
 
 **Shots:** the search-bar mock and the two-riders diagram, both already on the landing page as
 motion graphics and free to screen record.
@@ -123,7 +123,8 @@ motion graphics and free to screen record.
 ---
 
 # AD 4. Do Not Book This Call
-**Angle: disqualification. Metaphor: the door. ~35 seconds.**
+**Angle: disqualification. Metaphor: the door. ~39 seconds.**
+**Revised by Wajahat 2026-12-04.**
 
 Lifted in structure straight from the page's own "THIS IS NOT FOR EVERYONE" block, which is the
 most confident thing on the site. Disqualification ads qualify traffic before the click, which
@@ -139,21 +140,49 @@ is the whole job of a cold ad for a $500K-plus service.
 | Time | Voiceover | On screen |
 |---|---|---|
 | 0:00-0:03 | Do not book this call. | DO NOT BOOK THIS CALL |
-| 0:03-0:12 | Not if you're under five hundred thousand a year on Amazon. Not if you want revenue up whatever it costs. | UNDER $500K / GROWTH AT ANY COST |
-| 0:12-0:20 | Not if you want someone to just take orders. I need a say on structure and ads. | — |
-| 0:20-0:30 | Book it if you sell sports, cycling or apparel, you've got many models and sizes, and you've tried agencies and tools and still feel nobody gets your product. | SPORTS / CYCLING / APPAREL |
-| 0:30-0:35 | Fifteen minutes, free. If I can't help, I'll say so. | FREE 15-MINUTE CALL |
+| 0:03-0:13 | Not if you're under five hundred thousand a year on Amazon. And not if you want the payout to move but you want the listings left exactly as they are. | UNDER $500K / LISTINGS STAY AS THEY ARE |
+| 0:13-0:21 | Not if you want someone to just take orders. I need a say on structure and ads to actually help you. | — |
+| 0:21-0:31 | Book it if you sell sports, cycling or apparel, you've got a complex catalog with many models and sizes, and you've tried agencies and tools and still feel nobody gets your product. | SPORTS / CYCLING / APPAREL |
+| 0:31-0:39 | Fifteen to twenty minutes on a call, and it's free for the first ten bookings. If I can't help, I'll say so. | FREE 15-20 MINUTE CALL |
 
-**Shots:** Talha to camera, single take. Cheapest ad in the batch to produce and the best
-qualifier.
+**Shots, Tier 1 only:** Talha to camera, single take. Cheapest ad in the batch to produce and the
+best qualifier.
+
 **Policy note:** "Not if you are under five hundred thousand a year" describes the offer's
-criteria, not the reader. That is the safe side of the attributes line, but keep the phrasing as
+criteria, not the reader. That is the safe side of the attributes line. Keep the phrasing as
 written and do not change it to "if your business is too small".
+
+**Second disqualifier, why it is worded this way.** Wajahat's revision was "not if you want
+revenue up but you don't want to take action that's needed", which means the same thing as the
+third disqualifier and wastes a line. It is written here as the listings staying untouched,
+which keeps his meaning, makes it concrete, and keeps it separate from the question of who
+decides. The on-screen text was changed to match. **"GROWTH AT ANY COST" no longer applies and
+was removed.**
+
+### ⚠ One claim to confirm before this runs
+
+**"Free for the first ten bookings" is not true on the site.** The page offers a free call with
+no limit on it. An ad that implies the call starts costing money after ten bookings contradicts
+the page the click lands on, and a viewer who books eleventh and finds it still free has learned
+the ad was not straight with them. Meta also treats a limited-time price claim that is not
+honoured as misleading.
+
+Three ways out, in order of preference:
+
+1. **Make it true.** If Talha will genuinely charge for the call after ten, the line runs as
+   written and it is strong.
+2. **Swap the scarcity to the thing that is already real.** Capacity, not price:
+   *"Fifteen to twenty minutes on a call, free. I'm taking three Amazon brands right now. If I
+   can't help, I'll say so."* Same urgency, nothing invented, and it matches Ad 5.
+3. **Drop it.** *"Fifteen to twenty minutes on a call, free. If I can't help, I'll say so."*
+
+Running as written, per Wajahat 2026-12-04, pending his answer on which of the three.
 
 ---
 
 # AD 5. Sales Fell. Payout Went Up.
-**Angle: proof and logic. Metaphor: the leak. ~45 seconds. Read the constraints.**
+**Angle: proof and logic. Metaphor: the leak. ~55 seconds. Retargeting, not cold.**
+**Revised by Wajahat 2026-12-04.**
 
 ### Hook variants
 - **A.** "Their sales fell seventeen percent. Amazon paid them more."
@@ -164,20 +193,45 @@ written and do not change it to "if your business is too small".
 
 | Time | Voiceover | On screen |
 |---|---|---|
-| 0:00-0:05 | Their sales fell seventeen percent. Amazon paid them more. | SALES DOWN 17%. PAYOUT UP 21%. |
-| 0:05-0:15 | Tommaso Cycling. Shoes for two different cleat systems, sitting on the same listings. Buyers with different bikes, landing on the same page. | — |
-| 0:15-0:23 | Many bought the shoe that didn't fit. Then returned it. The ads paid for every one of those visits. | — |
-| 0:23-0:33 | We worked out which shoe fits which bike, then split the listings. One page, one kind of buyer. | before / after listing |
-| 0:33-0:40 | Ad spend, a hundred and eighty-six thousand down to seventy-nine. Payout, four twenty-seven up to five seventeen. | the case-study chart |
-| 0:40-0:45 | We didn't grow them. We stopped the leak. Fifteen minutes, free. | FREE 15-MINUTE CALL |
+| 0:00-0:05 | Their sales fell seventeen percent, yet Amazon paid them more. | SALES DOWN 17%. PAYOUT UP 21%. |
+| 0:05-0:14 | Tommaso Cycling. Their shoes clip into the pedal, and there are two clip systems that don't fit each other. Both kinds were sitting on the same listings. | TWO SYSTEMS. ONE LISTING. |
+| 0:14-0:25 | So a rider with one kind of pedal kept landing on a page selling the other. He'd buy it, it wouldn't fit, he'd send it back. And the ads had already paid for every one of those visits. | THAT WAS THE ACTUAL PROBLEM |
+| 0:25-0:33 | So how did we fix it? We worked out which shoe fits which bike, then split the listings. One page, one kind of buyer. | before / after listing |
+| 0:33-0:44 | Ad spend went from a hundred and eighty-six thousand down to seventy-nine. And what Amazon actually paid them went from four hundred and twenty-seven thousand up to five hundred and seventeen. | case-study chart, built live as he says it |
+| 0:44-0:55 | We didn't grow them. We found the problem and fixed it. I'm taking three Amazon brands right now. Before that, fifteen to twenty minutes on a call, free, to see if I can help with your catalog. | BOOK NOW / FREE 15-20 MINUTE CALL |
+
+**"Cleat" was cut, and here is what it meant.** A cleat is the small plate that bolts to the sole
+of a cycling shoe and clicks into the pedal. There are two incompatible patterns: road shoes are
+drilled for three bolts, mountain and gravel shoes for two. A shoe drilled for one will not take
+the other's cleat, so a rider with road pedals who buys a two-bolt shoe physically cannot clip
+in. **That is the whole Tommaso problem in one sentence, and it is why the returns were
+happening.** The word itself is cut from the script because `craft.md` P7 says never define a
+word in a reel. "Clip into the pedal" does the same job and needs no explaining.
+
+**On the numbers line.** Wajahat asked for this spoken as a sentence rather than read off a
+chart, so the figures now carry their own verbs and the chart draws itself underneath as he
+talks. The numbers themselves are unchanged and still come from Tommaso's P&L.
 
 **Required on screen whenever these figures appear. Not optional, not a footnote:**
 - *May-Aug 2026 vs May-Aug 2025. Work started January 2026.*
 - *Payout is what Amazon paid after its fees, refunds and ad spend. Before product cost. Not profit.*
 - *One client. Results vary.*
 
-**Naming:** Tommaso Cycling is cleared (`brand.md`). Michael Eddy's testimonial video exists and
-is on the page; his "no magic bullet" line is the strongest closer if a 60-second cut is wanted.
+**Naming:** Tommaso Cycling is cleared for paid (`brand.md`, 2026-12-04). Michael Eddy's
+testimonial video exists and is on the page; his "no magic bullet" line is the strongest closer
+if a 60-second cut is wanted.
+
+### ⚠ One claim to confirm before this runs
+
+**"I'm taking three Amazon brands right now" has to be true.** Unlike the ten-bookings line it is
+a capacity statement rather than a price one, which is both safer and stronger, and it is the
+kind of thing a buyer at this level will ask about on the call. If the real number is two or
+five, say that number instead. If there is no limit, cut the sentence.
+
+### A 40-second cut, if this is tested cold
+
+Keep 0:00-0:05, 0:05-0:14, 0:33-0:44 and 0:44-0:55. Drop the two mechanism blocks. The proof and
+the offer survive; the explanation goes. Retargeting gets the full 55.
 
 ---
 
@@ -201,7 +255,7 @@ is on the page; his "no magic bullet" line is the strongest closer if a 60-secon
 > $517K, May to August against the same months a year before. Their own sales fell 17% in that
 > period. This is money kept, not growth.
 >
-> Fifteen minutes, free. If we cannot help, we will say so.
+> Fifteen to twenty minutes, free. If we cannot help, we will say so.
 >
 > Tap below to pick a time.
 
@@ -221,7 +275,7 @@ is on the page; his "no magic bullet" line is the strongest closer if a 60-secon
 > then the campaigns. On a cycling brand with 30 parent listings and 700 SKUs, that took
 > hundreds of Amazon support cases to zero.
 >
-> Fifteen minutes, free. Bring your return reasons and your search term report if you have them.
+> Fifteen to twenty minutes, free. Bring your return reasons and your search term report if you have them.
 >
 > Click to pick a time.
 
@@ -230,8 +284,8 @@ is on the page; his "no magic bullet" line is the strongest closer if a 60-secon
 
 > Do not book this call if you are under $500K a year on Amazon.
 >
-> Do not book it if you want revenue up whatever it costs. Do not book it if you want someone to
-> take orders without a say on structure and ads.
+> Do not book it if you want the payout to move but the listings left exactly as they are. Do not
+> book it if you want someone to take orders without a say on structure and ads.
 >
 > Book it if you sell sports, cycling or apparel on Amazon, carry many models, colours and
 > sizes, and have tried agencies, freelancers and tools while still feeling that nobody gets
@@ -242,7 +296,7 @@ is on the page; his "no magic bullet" line is the strongest closer if a 60-secon
 >
 > Four years, 50-plus Amazon brands, 11 of them above $1M.
 >
-> Fifteen minutes, free. If we cannot help, we will say so.
+> Fifteen to twenty minutes, free. If we cannot help, we will say so.
 >
 > Tap below.
 
@@ -260,7 +314,7 @@ is on the page; his "no magic bullet" line is the strongest closer if a 60-secon
 >
 > We rebuild the structure so each page serves one kind of buyer, then rebuild the ads behind it.
 >
-> Fifteen minutes, free, on your own catalog.
+> Fifteen to twenty minutes, free, on your own catalog.
 >
 > Click to pick a time.
 
@@ -300,7 +354,7 @@ is on the page; his "no magic bullet" line is the strongest closer if a 60-secon
 | 2 | **Ad 4, Do Not Book** | Single take, no graphics, best qualifier. Cheapest to shoot |
 | 3 | **Ad 1, Paid Three Times** | The core VSL argument |
 | 4 | **Ad 3, One Page Four Buyers** | Needs two screen recordings. Highest ceiling |
-| 5 | **Ad 5, Sales Fell** | Retargeting, not cold. Proof lands best on people who already watched the VSL |
+| 5 | **Ad 5, Sales Fell** | Retargeting, not cold, at the full 55 seconds. Proof lands best on people who already watched the VSL. A 40-second cut is specced if it is tested cold |
 
 Pair each ad with the primary text of the same angle. Do not run two variations that say the
 same thing in different words.

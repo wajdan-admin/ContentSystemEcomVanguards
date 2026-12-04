@@ -22,16 +22,19 @@ When they disagree, the man is right and the copy is wrong.
 
 | Conflict | Page says | VSL says | In force |
 |---|---|---|---|
-| Length of the free call | 20 minutes, in all six places including every button | *"book a free 15 minute call"* | **15 minutes** |
+| Length of the free call | 20 minutes, in all six places including every button | *"book a free 15 minute call"* | **15 to 20 minutes**, see below |
 
 That is the only outright contradiction between the two. Everywhere else the VSL adds detail the
 page omits rather than disputing it: the cycling brand is **a million dollar brand**, its catalog
 was **30 parent listings and 700 SKUs**, and the engagement **took hundreds of Amazon support
 cases down to zero**. All three are kept.
 
-**One practical consequence to deal with at source.** Content now promises a 15 minute call and
-the booking page still says 20 in six places. A viewer who acts on a reel lands on a page that
-contradicts it. The fix belongs on the page, not in the scripts.
+**Closed a different way, 2026-12-04.** Wajahat wrote "15-20 minutes" into the ad scripts, and
+that is the better answer than either source alone. It is true under the VSL and true under the
+page, so the viewer who books is never contradicted by what they land on, and **the page no
+longer has to be corrected in six places.** All five ads now say fifteen to twenty minutes in
+voiceover and FREE 15-20 MINUTE CALL on screen. Talha can still shorten the page to one number
+if he prefers, but it is no longer blocking anything.
 
 ---
 
@@ -261,13 +264,22 @@ Scripts are written against Tier 1 and marked where a Tier 2 clip would upgrade 
 3. **Tier 2 footage.** The four captures listed under Production constraints. An ask, not a
    blocker.
 
+4. **Is the call free for the first ten bookings only?** Wajahat put that line in Ad 4 on
+   2026-12-04. The page offers a free call with no limit on it, so as written the ad contradicts
+   the page it clicks through to. Either Talha genuinely charges after ten bookings, or the line
+   becomes the capacity limit instead. **This one blocks Ad 4 going live, not shooting it.**
+5. **Is Talha taking exactly three Amazon brands?** In Ad 5 as written, and offered as the
+   replacement scarcity for Ad 4. A capacity limit is safer than a price limit and stronger on a
+   call at this price, but the number has to be the real one. If there is no limit, the sentence
+   comes out.
+
 ### Closed
 
 | Decision | Resolution | When |
 |---|---|---|
 | Store owners or their customers | **Store owners.** US sports, cycling and apparel brands on Amazon, $500K-$1M+ | 2026-12-02 |
 | VSL or page as source of truth | **VSL wins on any conflict.** Page true where it does not contradict | 2026-12-03 |
-| Length of the free call | **15 minutes**, per the VSL. Page says 20 and needs correcting at source | 2026-12-03 |
+| Length of the free call | **15 to 20 minutes.** True under both sources, so the page needs no correction. Supersedes the 15-minute reading | 2026-12-03 / 04 |
 | Who approves a script | **Talha** | 2026-12-03 |
 | Brand account or personal | **Talha's personal account.** Reasoning under Who they are | 2026-12-03 |
 | Where cold reel traffic lands | **The Three Checks lead magnet**, not `/apply`. Reasoning under Where traffic goes | 2026-12-03 |
