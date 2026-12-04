@@ -2,6 +2,12 @@
 **Path D discovery. First run 2026-12-03 on Instagram/TikTok: failed. Re-run same day on
 YouTube with seller vocabulary: succeeded. 35 vidIQ credits total.**
 
+> **Corrected 2026-12-04 by the Apify teardowns in `hooks.md`.** Two of the three channels named
+> below as models — **@ppcwithprachi** and **@lucadavenport** — were ranked on per-Short averages
+> inflated by one off-niche viral video each (a consumer deal video at 320K, an Alibaba scam
+> warning at 117K). Neither serves Talha's buyer. **@chris-rawlings holds up.** Read section 3
+> with that in mind, and read `hooks.md` section 1 first.
+
 ---
 
 ## 1. The finding that changes the plan
