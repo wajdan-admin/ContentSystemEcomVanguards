@@ -250,6 +250,56 @@ the offer survive; the explanation goes. Retargeting gets the full 52.
 
 ---
 
+# AD 6. The Question He Cannot Type
+**Angle: the search bar hook running straight into the ACoS argument. Metaphor: the guess.
+~46 seconds. Written 2026-12-04 at Wajahat's request.**
+
+**Why this exists.** Ad 3 has the best hook in the batch and a body that stays on the catalog.
+Ad 2 has the best body and an opener that only lands on someone who already thinks in ACoS.
+This joins them, and the join is the strongest part: **he cannot type the question, so he
+guesses, and the guess comes back as a return that your ACoS still counts as a sale.** Three
+beats, one causal chain, no leaps.
+
+### Hook variants
+- **A.** "Nobody has ever typed 'shoes that fit my X bike' into Amazon."
+- **B.** "The buyer cannot ask the one question he has. So he guesses, and you pay for it."
+- **C.** "Nobody searches for the thing that actually decides the sale."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:05 | Nobody has ever typed "shoes that fit my X bike" into Amazon. | a search bar typing it, NOBODY TYPES THIS |
+| 0:05-0:14 | But that's the only thing the buyer wants to know. He can't type it, so he guesses. And when he guesses wrong, he sends it back. | HE GUESSES |
+| 0:14-0:22 | Here's what hides it. That return still counts as a sale in your ACoS. Go and check. It's still sitting in there. | STILL COUNTS AS A SALE |
+| 0:22-0:31 | And every agency in this category is selling you a lower ACoS. All of them moving a number that can't see your refunds. | THE CATEGORY SELLS ACoS |
+| 0:31-0:39 | I don't start with the ads. I start with the buyer. What's confusing him, then the page, then the campaigns. | STARTS WITH: THE BUYER |
+| 0:39-0:46 | Fifteen to twenty minutes on a call, free. I'll show you where it's leaking. | FREE 15-20 MINUTE CALL |
+
+**Shots, Tier 1 only:** the search-bar mock from the landing page for the opener, Talha to camera
+for everything after it. **Do not name any agency on camera.** Describing the category is safe,
+naming firms is not.
+
+**A 35-second cut.** Drop 0:22-0:31, the agency beat, and go from "it's still sitting in there"
+straight to "I don't start with the ads". The argument survives intact; what is lost is the
+enemy. Test the full version first, because the enemy is what makes the viewer angry enough to
+tap.
+
+### What this does to Ads 2 and 3
+
+**It competes with both, and it should not run alongside both.**
+
+- **Against Ad 3** it is a straight upgrade. Same hook, a body that gets to a checkable claim
+  instead of staying on catalog structure. If this wins, retire Ad 3.
+- **Against Ad 2** it is a real test. Ad 2 opens on the checkable claim, which is the single
+  strongest line we have, and gets to the point nine seconds sooner. This one earns the claim
+  first but spends fourteen seconds doing it.
+
+**Run Ad 6 against Ad 2, same budget, same audience.** That is the only way to find out whether
+the setup pays for itself or whether the claim should lead.
+
+---
+
 # Copy pack
 
 ## Primary text, variation 1 — The Third Payment
@@ -366,9 +416,10 @@ the offer survive; the explanation goes. Retargeting gets the full 52.
 | Priority | Ad | Reason |
 |---|---|---|
 | 1 | **Ad 2, The Wrong Number** | Checkable in the viewer's own account in under a minute. Strongest cold opener and policy-safe |
+| 1= | **Ad 6, The Question He Cannot Type** | Run head to head against Ad 2. Same claim, earned rather than asserted. Whichever wins, the other stays in rotation |
 | 2 | **Ad 4, Do Not Book** | Single take, no graphics, best qualifier. Cheapest to shoot |
 | 3 | **Ad 1, Paid Three Times** | The core VSL argument |
-| 4 | **Ad 3, One Page Four Buyers** | Needs two screen recordings. Highest ceiling |
+| 4 | **Ad 3, One Page Four Buyers** | Needs two screen recordings. Hold it until Ad 6 has run, since Ad 6 is this hook with a stronger body |
 | 5 | **Ad 5, Sales Fell** | Retargeting, not cold, at the full 52 seconds. Proof lands best on people who already watched the VSL. A 38-second cut is specced if it is tested cold |
 
 Pair each ad with the primary text of the same angle. Do not run two variations that say the
