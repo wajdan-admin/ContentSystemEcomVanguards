@@ -72,7 +72,7 @@ graphic for the middle. Any public Amazon listing as b-roll.
 
 # AD 2. The Wrong Number
 **Angle: attack the metric they are proud of. Metaphor: a scoreboard that does not count the
-returns. ~35 seconds.**
+returns. ~38 seconds. Revised 2026-12-04.**
 
 ### Hook variants
 - **A.** "You are watching the wrong number."
@@ -84,10 +84,10 @@ returns. ~35 seconds.**
 | Time | Voiceover | On screen |
 |---|---|---|
 | 0:00-0:05 | A buyer who returns the product still counts as a sale in your ACoS. | STILL COUNTS AS A SALE |
-| 0:05-0:12 | Go and check. It's still in there. Every agency in this category sells you a lower ACoS. | — |
-| 0:12-0:20 | Lower ACoS. Hit your ACoS target. Same ACoS or you don't pay. Every one of those moves a number that can't see your refunds. | THE CATEGORY SELLS ACoS |
-| 0:20-0:30 | I don't start with the ads. I start with the buyer. What confuses them, then the page, then the campaigns. | STARTS WITH: THE BUYER |
-| 0:30-0:35 | Fifteen to twenty minutes, free. I'll show you where it's leaking. | FREE 15-20 MINUTE CALL |
+| 0:05-0:10 | Go and check. It's still sitting in there. | — |
+| 0:10-0:21 | Every agency in this category promises you the same thing. A lower ACoS. Hit your target. Same ACoS or you don't pay. And every one of those moves a number that can't see your refunds. | THE CATEGORY SELLS ACoS |
+| 0:21-0:30 | I don't start with the ads. I start with the buyer. What's confusing him, then the page, then the campaigns. | STARTS WITH: THE BUYER |
+| 0:30-0:38 | Fifteen to twenty minutes on a call, free. I'll show you where it's leaking. | FREE 15-20 MINUTE CALL |
 
 **Shots:** Talha to camera, cut with the comparison table from the page. **Do not name any
 agency on camera.** The category headlines are real and currently running (`meta-swipe.md`), but
@@ -96,11 +96,16 @@ describing the category is safe and naming firms is not.
 **This is the strongest ad in the batch.** The opening line is checkable inside the viewer's own
 account in under a minute, and it is behaviour, not an attribute, so it clears Meta policy.
 
+**Revision 2026-12-04.** The competitor promises were four fragments in a row and read like a
+list. They now sit inside a sentence that says what they are, so Talha is talking rather than
+reciting. "Go and check" was given its own beat, because it is an instruction and the viewer
+needs the half second to register it. Three seconds longer, and it flows.
+
 ---
 
 # AD 3. One Page, Four Buyers
 **Angle: pain, shown not told. Metaphor: one page serving buyers it cannot tell apart.
-~40 seconds.**
+~42 seconds. Revised 2026-12-04.**
 
 ### Hook variants
 - **A.** "Nobody has ever typed 'shoes that fit my X bike' into Amazon."
@@ -112,13 +117,18 @@ account in under a minute, and it is behaviour, not an attribute, so it clears M
 | Time | Voiceover | On screen |
 |---|---|---|
 | 0:00-0:05 | Nobody has ever typed "shoes that fit my X bike" into Amazon. | search bar typing it, NOBODY TYPES THIS |
-| 0:05-0:12 | But that's the only question the buyer has. They can't ask it, so the listing has to answer it first. | — |
-| 0:12-0:22 | Two riders click the same ad. One buys the right shoe. One sends it back. Same page, same spend. | two-riders diagram |
-| 0:22-0:32 | Now put thirty parent listings behind that. Seven hundred SKUs. All built when adding a model was the right call. | 30 LISTINGS / 700 SKUs |
-| 0:32-0:40 | The search term didn't fail you. The page did. Fifteen to twenty minutes, free, and we'll look at yours. | FREE 15-20 MINUTE CALL |
+| 0:05-0:12 | But that's the only thing the buyer wants to know. He can't type it, so your page has to answer it before he asks. | — |
+| 0:12-0:22 | Two riders click the same ad. One buys the right shoe. One sends it back. Same page, same spend. | two riders, one page |
+| 0:22-0:32 | Now put thirty parent listings behind that. Seven hundred SKUs. All of it built back when adding one more model was the right call. | 30 LISTINGS / 700 SKUs |
+| 0:32-0:42 | The search term didn't fail you. The page did. Fifteen to twenty minutes on a call, free, and we'll go through your complex catalog. | FREE 15-20 MINUTE CALL |
 
 **Shots:** the search-bar mock and the two-riders diagram, both already on the landing page as
 motion graphics and free to screen record.
+
+**Revision 2026-12-04.** "The only question the buyer has" was an abstraction about questions.
+It is now about the buyer: he wants to know one thing and cannot type it. "The listing" became
+"your page", which puts it in the viewer's own account. The close names the complex catalog, as
+in Ads 4 and 5.
 
 ---
 
