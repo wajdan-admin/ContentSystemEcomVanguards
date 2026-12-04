@@ -181,7 +181,7 @@ Running as written, per Wajahat 2026-12-04, pending his answer on which of the t
 ---
 
 # AD 5. Sales Fell. Payout Went Up.
-**Angle: proof and logic. Metaphor: the leak. ~55 seconds. Retargeting, not cold.**
+**Angle: proof and logic. Metaphor: the leak. ~52 seconds. Retargeting, not cold.**
 **Revised by Wajahat 2026-12-04.**
 
 ### Hook variants
@@ -194,19 +194,24 @@ Running as written, per Wajahat 2026-12-04, pending his answer on which of the t
 | Time | Voiceover | On screen |
 |---|---|---|
 | 0:00-0:05 | Their sales fell seventeen percent, yet Amazon paid them more. | SALES DOWN 17%. PAYOUT UP 21%. |
-| 0:05-0:14 | Tommaso Cycling. Their shoes clip into the pedal, and there are two clip systems that don't fit each other. Both kinds were sitting on the same listings. | TWO SYSTEMS. ONE LISTING. |
-| 0:14-0:25 | So a rider with one kind of pedal kept landing on a page selling the other. He'd buy it, it wouldn't fit, he'd send it back. And the ads had already paid for every one of those visits. | THAT WAS THE ACTUAL PROBLEM |
-| 0:25-0:33 | So how did we fix it? We worked out which shoe fits which bike, then split the listings. One page, one kind of buyer. | before / after listing |
-| 0:33-0:44 | Ad spend went from a hundred and eighty-six thousand down to seventy-nine. And what Amazon actually paid them went from four hundred and twenty-seven thousand up to five hundred and seventeen. | case-study chart, built live as he says it |
-| 0:44-0:55 | We didn't grow them. We found the problem and fixed it. I'm taking three Amazon brands right now. Before that, fifteen to twenty minutes on a call, free, to see if I can help with your catalog. | BOOK NOW / FREE 15-20 MINUTE CALL |
+| 0:05-0:11 | Tommaso Cycling. Shoes for two different bikes, sitting on the same listing. | TWO BIKES. ONE LISTING. |
+| 0:11-0:22 | So the buyer couldn't tell which pair was his. He'd pick one, it wouldn't fit his bike, he'd send it back. And the ads had already paid for that visit. | THAT WAS THE ACTUAL PROBLEM |
+| 0:22-0:30 | So how did we fix it? We worked out which shoe fits which bike, then split the listings. One page, one kind of buyer. | before / after listing |
+| 0:30-0:41 | Ad spend went from a hundred and eighty-six thousand down to seventy-nine. And what Amazon actually paid them went from four hundred and twenty-seven thousand up to five hundred and seventeen. | case-study chart, built live as he says it |
+| 0:41-0:52 | We didn't grow them. We found the problem and fixed it. I'm taking three Amazon brands right now. Before that, fifteen to twenty minutes on a call, free, to see if I can help with your complex catalog. | BOOK NOW / FREE 15-20 MINUTE CALL |
 
-**"Cleat" was cut, and here is what it meant.** A cleat is the small plate that bolts to the sole
-of a cycling shoe and clicks into the pedal. There are two incompatible patterns: road shoes are
-drilled for three bolts, mountain and gravel shoes for two. A shoe drilled for one will not take
-the other's cleat, so a rider with road pedals who buys a two-bolt shoe physically cannot clip
-in. **That is the whole Tommaso problem in one sentence, and it is why the returns were
-happening.** The word itself is cut from the script because `craft.md` P7 says never define a
-word in a reel. "Clip into the pedal" does the same job and needs no explaining.
+**The setup line is deliberately thin.** "Shoes for two different bikes, sitting on the same
+listing" is the whole problem and it needs no explaining, which is the point. Wajahat cut the
+longer version on 2026-12-04 for being too basic and too slow, and he was right: a retargeting
+viewer has already watched the VSL and does not need the pedal standards taught to them.
+
+**For the record, since it is the real mechanism and will come up on calls.** A cleat is the
+small plate that bolts to the sole of a cycling shoe and clicks into the pedal. There are two
+incompatible patterns: road shoes are drilled for three bolts, mountain and gravel shoes for
+two. A shoe drilled for one physically will not take the other's cleat, so a rider with road
+pedals who buys a two-bolt shoe cannot clip in, and sends it back. **That is why the returns
+were happening.** The word stays out of every script, per `craft.md` P7: never define a word in
+a reel.
 
 **On the numbers line.** Wajahat asked for this spoken as a sentence rather than read off a
 chart, so the figures now carry their own verbs and the chart draws itself underneath as he
@@ -228,10 +233,10 @@ a capacity statement rather than a price one, which is both safer and stronger, 
 kind of thing a buyer at this level will ask about on the call. If the real number is two or
 five, say that number instead. If there is no limit, cut the sentence.
 
-### A 40-second cut, if this is tested cold
+### A 38-second cut, if this is tested cold
 
-Keep 0:00-0:05, 0:05-0:14, 0:33-0:44 and 0:44-0:55. Drop the two mechanism blocks. The proof and
-the offer survive; the explanation goes. Retargeting gets the full 55.
+Keep 0:00-0:05, 0:05-0:11, 0:30-0:41 and 0:41-0:52. Drop the problem and the fix. The proof and
+the offer survive; the explanation goes. Retargeting gets the full 52.
 
 ---
 
@@ -354,7 +359,7 @@ the offer survive; the explanation goes. Retargeting gets the full 55.
 | 2 | **Ad 4, Do Not Book** | Single take, no graphics, best qualifier. Cheapest to shoot |
 | 3 | **Ad 1, Paid Three Times** | The core VSL argument |
 | 4 | **Ad 3, One Page Four Buyers** | Needs two screen recordings. Highest ceiling |
-| 5 | **Ad 5, Sales Fell** | Retargeting, not cold, at the full 55 seconds. Proof lands best on people who already watched the VSL. A 40-second cut is specced if it is tested cold |
+| 5 | **Ad 5, Sales Fell** | Retargeting, not cold, at the full 52 seconds. Proof lands best on people who already watched the VSL. A 38-second cut is specced if it is tested cold |
 
 Pair each ad with the primary text of the same angle. Do not run two variations that say the
 same thing in different words.
