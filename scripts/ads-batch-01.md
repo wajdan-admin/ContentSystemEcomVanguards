@@ -901,7 +901,7 @@ for it, which is the same claim aimed at someone instead of at nobody.
 **Template:** *[Authority] ranks [what your audience spends money on]* — the authority-reveal
 container, nearest linked example https://www.instagram.com/reel/DgNYbCXMzX4/
 **Angle: authority, then a reveal that nobody can check on their own. ~52 seconds. Cold.**
-**FINAL. Revised by Wajahat 2026-12-05.**
+**FINAL. Revised by Wajahat 2026-12-05. Separate PDF: `scripts/ecomvanguards-ad-13.pdf`.**
 
 ### Hook variants
 - **A.** "I've worked inside fifty Amazon catalogs. Here's where the money actually goes."
