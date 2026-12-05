@@ -300,6 +300,122 @@ the setup pays for itself or whether the claim should lead.
 
 ---
 
+# Reshaped batch, 2026-12-04
+
+**Three ads already in this file, rebuilt inside formats that are proven at scale.** The formats
+come from `hooks.md` and from business creators doing the same job Talha does: one person, a
+camera, a claim. Every reference below is a real Short with its view count and link.
+
+**The format transfers. The view counts do not.** Codie Sanchez has 1.5M subscribers and these
+are organic. These are bought placements, so what is being borrowed is the shape that earns the
+scroll-stop, not the reach.
+
+Each reshape is a **variant to test against its parent**, not a replacement. Keep both live.
+
+---
+
+## AD 1R. How Your Amazon Ads Really Lose Money
+**Reshape of Ad 1, Paid Three Times. ~40 seconds.**
+
+**Reference: Codie Sanchez, "How gas stations really make money (spoiler: it's not from gas)",
+9,700,000 views.** https://www.youtube.com/shorts/Abqg0zeI01k
+
+**Why this format.** It reveals the hidden economics of something the viewer sees every day, and
+the spoiler in the opening line pre-loads the argument so the body is confirmation rather than
+persuasion. Ad 1 currently makes the viewer wait twelve seconds for the third payment. This
+gives it away immediately and spends the time on evidence instead.
+
+### Hook variants
+- **A.** "How your Amazon ads really lose money. And it's not the ads."
+- **B.** "Your Amazon ads are not losing you money. The third payment is."
+- **C.** "There are three payments on every Amazon sale. You can see two of them."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:06 | How your Amazon ads really lose money. And it's not the ads. | HOW AMAZON ADS REALLY LOSE MONEY / SPOILER: NOT THE ADS |
+| 0:06-0:14 | You pay once for the click. Amazon takes its cut of the sale. Those are the two you can see. | 1 THE CLICK / 2 THE FEE |
+| 0:14-0:24 | Here's the third. The buyer sends it back. In apparel and shoes you pay a returns fee on top, and the unit often comes back unsellable. | 3 THE RETURN |
+| 0:24-0:32 | And your ACoS never saw it. Refunds land in a different report, weeks later. | ACoS CANNOT SEE IT |
+| 0:32-0:40 | That's why the ad numbers look fine and the payout doesn't. Fifteen to twenty minutes on a call, free. Bring your return report. | FREE 15-20 MINUTE CALL |
+
+**Fact check on 0:14.** Amazon charges a returns processing fee in apparel and shoes
+specifically, which is Talha's category. That is a published Amazon fee, not a claim about a
+client, so it is safe to state. Do not extend it to categories where it does not apply.
+
+---
+
+## AD 5R. How Tommaso Actually Got Amazon To Pay Them More
+**Reshape of Ad 5, Sales Fell. ~50 seconds. Retargeting.**
+
+**Reference: Codie Sanchez, "How Ryan Reynolds ACTUALLY Became a Billionaire", 13,000,000
+views.** https://www.youtube.com/shorts/cesrZd73sQY
+
+**Why this format.** Everyone assumes it happened one way, it did not, here is the real
+mechanism, and the number arrives last as the payoff. Ad 5 currently opens on the number, which
+spends the strongest asset in the first five seconds and leaves the rest to explain it. This
+holds the number back and makes the viewer wait for it.
+
+### Hook variants
+- **A.** "How Tommaso Cycling actually got Amazon to pay them more. They sold less."
+- **B.** "Everyone thinks you fix a payout by selling more. Here's what actually worked."
+- **C.** "They did not grow. Amazon paid them ninety thousand more anyway."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:06 | How Tommaso Cycling actually got Amazon to pay them more. They sold less. | THEY SOLD LESS |
+| 0:06-0:13 | Everyone assumes you fix a payout by selling more. More spend, more traffic, more volume. | MORE SPEND. MORE TRAFFIC. |
+| 0:13-0:23 | They had shoes for two different bikes sitting on one listing. The buyer couldn't tell which pair was his, so he guessed. | TWO BIKES. ONE LISTING. |
+| 0:23-0:31 | Those guesses came back. And the ads had already paid for every one of them. | — |
+| 0:31-0:41 | So we split the listings. One page, one kind of buyer. Then we cut the spend from a hundred and eighty-six thousand to seventy-nine. | THE LISTING, BEFORE AND AFTER |
+| 0:41-0:50 | Sales fell seventeen percent. Amazon paid them ninety thousand more. Fifteen to twenty minutes on a call, free. | SALES DOWN 17% / PAYOUT UP 21% / FREE 15-20 MINUTE CALL |
+
+**The four disclaimers from Ad 5 apply here unchanged.** Period, payout definition, the 17%
+fall, one client. Nothing about the reshape relaxes them.
+
+---
+
+## AD 4R. Four Kinds Of Amazon Seller I Turn Away
+**Reshape of Ad 4, Do Not Book This Call. ~48 seconds.**
+
+**References: Codie Sanchez, "Three Worst Businesses You Could Ever Buy", 6,900,000 views**
+https://www.youtube.com/shorts/SWgV7IlOR_4 — **and "6 Businesses That Rarely Fail", 6,800,000
+views** https://www.youtube.com/shorts/s4UkCaf_scs
+
+**Why this format.** A count in the first line sets an expectation the viewer stays to see
+closed, and on that channel the negative list consistently beats the positive one. Ad 4 is
+already a disqualification ad; it just is not counted. Numbering it is the whole change.
+
+### Hook variants
+- **A.** "Four kinds of Amazon seller I turn away."
+- **B.** "I say no to four kinds of Amazon brand. Here they are."
+- **C.** "Most Amazon sellers who book this call should not have."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:04 | Four kinds of Amazon seller I turn away. | FOUR KINDS I TURN AWAY |
+| 0:04-0:10 | One. Under five hundred thousand a year. The work costs more than it returns at that size. | 1. UNDER $500K |
+| 0:10-0:17 | Two. Wants the payout to move but wants the listings left exactly as they are. Can't be done. | 2. LISTINGS STAY AS THEY ARE |
+| 0:17-0:24 | Three. Wants someone to take orders. I need a say on structure and ads or I can't help. | 3. WANTS AN ORDER TAKER |
+| 0:24-0:31 | Four. Certain it's an ads problem. Usually it's the page the ad paid for. | 4. "IT'S AN ADS PROBLEM" |
+| 0:31-0:41 | So who's left? Sports, cycling or apparel. A complex catalog. Tried agencies and tools and still feels nobody gets the product. | SPORTS / CYCLING / APPAREL |
+| 0:41-0:48 | Fifteen to twenty minutes on a call, free. If I can't help, I'll say so. | FREE 15-20 MINUTE CALL |
+
+**The fourth disqualifier is new.** The format needs four and the page gives three, so it comes
+from the VSL instead: *"He thought he had a TACoS problem, but actually he had a conversion and
+a refund problem."* It is Talha's own diagnosis, turned into a filter.
+
+**"Free for the first ten bookings" is deliberately not in this version**, because that claim is
+still unanswered. If it gets confirmed, it goes in the last line. If it does not, this version
+is the one that ships.
+
+---
+
 # Copy pack
 
 ## Primary text, variation 1 — The Third Payment
