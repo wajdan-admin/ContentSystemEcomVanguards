@@ -901,6 +901,7 @@ for it, which is the same claim aimed at someone instead of at nobody.
 **Template:** *[Authority] ranks [what your audience spends money on]* — the authority-reveal
 container, nearest linked example https://www.instagram.com/reel/DgNYbCXMzX4/
 **Angle: authority, then a reveal that nobody can check on their own. ~52 seconds. Cold.**
+**FINAL. Revised by Wajahat 2026-12-05.**
 
 ### Hook variants
 - **A.** "I've worked inside fifty Amazon catalogs. Here's where the money actually goes."
@@ -913,9 +914,9 @@ container, nearest linked example https://www.instagram.com/reel/DgNYbCXMzX4/
 |---|---|---|
 | 0:00-0:07 | I've worked inside fifty Amazon catalogs. Here's where the money actually goes. | 50+ AMAZON BRANDS / 11 ABOVE $1M |
 | 0:07-0:14 | Everybody looks at the bid first. Then the keyword. Then how the campaigns are built. | BID. KEYWORD. STRUCTURE. |
-| 0:14-0:21 | All three are real. In a complex catalog, almost none of it is the thing. | ALMOST NEVER THE THING |
-| 0:21-0:32 | It goes out through the clicks that bought and then sent it back. The ad paid. The sale reversed. And the return sits on the listing it came from. | WHERE IT ACTUALLY GOES |
-| 0:32-0:42 | And nothing adds that up for you. Your ACoS doesn't know a refund happened. That's why your payout reads thinner than your ad numbers say it should. | NO REPORT ADDS THIS UP |
+| 0:14-0:21 | All three are real. In a complex catalog, almost none of it is the problem. | ALMOST NEVER THE PROBLEM |
+| 0:21-0:32 | It goes out on the sales that come back. You pay for the click, the order comes in, then it goes back. The sale goes away. The ad spend doesn't. | WHERE IT ACTUALLY GOES |
+| 0:32-0:42 | And your ACoS still counts that sale, as if it never came back. So the ad report looks good and your payout doesn't. Nothing puts those two side by side. | NO REPORT ADDS THIS UP |
 | 0:42-0:52 | Fifteen to twenty minutes on a call, free, on your complex catalog, and we'll find where yours is going. | FREE 15-20 MINUTE CALL |
 
 ### On the two numbers in this one
@@ -933,6 +934,35 @@ reads as a result claim in the cut, drop it and leave "50+ AMAZON BRANDS" alone.
 Amazon's fee treatment on a refund varies by category and programme, and nothing in `brand.md`
 pins it down, so the line is out. The argument does not need it: the ad spend is gone whether or
 not a fee came back, and that is the whole point.
+
+### On the 2026-12-05 revision: the middle two rows in plain words
+
+**What was wrong with the old 0:21.** *"The clicks that bought and then sent it back"* asked the
+viewer to accept that a click buys something and then returns it. Nothing in the real world does
+that, so he has to translate the sentence before he can agree with it, and at twenty-one seconds
+into a cold ad he does not translate, he scrolls.
+
+**It is now a sequence of four plain events in the order they happen.** You pay for the click,
+the order comes in, then it goes back. No actor, no metaphor, nothing to decode. Then the whole
+idea lands in eight words: **"The sale goes away. The ad spend doesn't."** That is the concept,
+and it is the shortest the concept can be said.
+
+**No pronoun for the buyer.** "He buys, he returns it" was one option and it is weaker, because
+it puts a stranger in the middle of a sentence that is about the viewer's money. "The order comes
+in, then it goes back" keeps the viewer as the only person in the row.
+
+**0:32 now gives the reason, not a second description.** The old version said *"nothing adds that
+up for you"* and then said the ACoS part, which is the same point twice. It now runs
+cause-then-consequence: the ACoS still counts a sale that reversed, so one report looks good
+while the payout does not, and nothing in Seller Central shows them together. The third sentence
+earns the on-screen line instead of repeating it.
+
+**One alignment fix.** Wajahat changed 0:14 to *"almost none of it is the problem"*, so the
+on-screen card moved from ALMOST NEVER THE THING to **ALMOST NEVER THE PROBLEM** to match.
+
+**0:21's card stays WHERE IT ACTUALLY GOES** because it closes the loop the hook opened. If a
+sharper card is wanted there, THE SALE REVERSES / THE AD SPEND DOES NOT is the alternative, and
+it costs the callback.
 
 ---
 
