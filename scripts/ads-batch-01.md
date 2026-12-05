@@ -791,7 +791,7 @@ with questions or exclamation marks. **No figure appears that is not in `brand.m
 **Template:** *Here's what happens when you hire me as your [role]* — @iammadisonswamy
 (supplied as a file, no URL).
 **Angle: the process, shown in order. ~52 seconds. Cold or retargeting.**
-**FINAL. Revised by Wajahat 2026-12-05.**
+**FINAL. Revised by Wajahat 2026-12-05. Separate PDF: `scripts/ecomvanguards-ad-11.pdf`.**
 
 **Why this one is worth shooting first of the four.** The buyer has already paid an agency, a
 freelancer and a software tool, and all three left him feeling nobody understood his product.
