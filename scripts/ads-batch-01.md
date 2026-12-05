@@ -416,6 +416,87 @@ is the one that ships.
 
 ---
 
+# AD 7. The Truth About Amazon Margins After Returns
+**Format borrowed from the only in-niche proof that exists for this argument. ~42 seconds.**
+
+**Reference: THE ECOM KING, "The Truth About Shopify Dropshipping Profit Margins", 111,000
+views.** https://www.youtube.com/shorts/NPiBZ7iV1V0
+
+**Why this format.** It names a number the viewer believes, then takes it apart with the
+deductions nobody counts. 111,000 is the ceiling for this argument anywhere in the category, and
+it is still the closest thing to proof EcomVanguards has for its core claim.
+
+**Built without inventing a single figure.** The obvious version of this script walks through
+"$100 sale, minus referral fee, minus FBA, minus ads". Every one of those numbers would have
+been made up, and `brand.md` forbids that. **So the script uses the viewer's own numbers
+instead**, which is also the stronger move: he cannot argue with his own report.
+
+### Hook variants
+- **A.** "The truth about Amazon margins after returns."
+- **B.** "The number you call your margin is missing a line."
+- **C.** "You know your fees. You know your ad cost. You do not know your margin."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:05 | The truth about Amazon margins after returns. | THE TRUTH ABOUT AMAZON MARGINS |
+| 0:05-0:13 | You know your referral fee. You know your FBA fee. You know what an ad costs you per sale. | REFERRAL / FBA / ADS |
+| 0:13-0:22 | Subtract those three and you get the number most sellers call their margin. That number is wrong. | "MARGIN" |
+| 0:22-0:33 | It doesn't have the refund in it. Apparel and footwear come back at a rate that changes the answer, and Amazon charges a returns fee on top. | THE LINE NOBODY SUBTRACTS |
+| 0:33-0:42 | Open your return report and put that number in. Then tell me what your margin is. Fifteen to twenty minutes on a call, free. | FREE 15-20 MINUTE CALL |
+
+**On 0:22.** "At a rate that changes the answer" is deliberate. Apparel and footwear are
+high-return categories and Amazon's returns processing fee genuinely applies to them, both
+checkable. A specific return percentage is not, so none is stated. **Do not let anyone put a
+number in that line later.**
+
+**Shots, Tier 1 only:** Talha to camera throughout. The three deductions can be plain text
+stacking up on screen. No Seller Central access needed.
+
+---
+
+# AD 8. Is Amazon Still Worth It If You Sell Apparel
+**The doubt question. ~42 seconds.**
+
+**References: Travis Marziani, "Is Amazon Still Worth It in 2026?", 272,000 views**
+https://www.youtube.com/shorts/Gy8gfOLkin0 — **and "Is Amazon FBA Still Worth It in 2024?",
+193,000 views** https://www.youtube.com/shorts/xJAppvsyYpc
+
+**Why this format.** It worked twice, two years apart, on the same channel. It asks out loud the
+thing the viewer has been thinking privately and has not said to anyone. For a brand owner
+watching a payout fall while sales hold, that question is already in his head.
+
+### Hook variants
+- **A.** "Is Amazon still worth it if you sell apparel?"
+- **B.** "Every apparel brand on Amazon is asking the same question right now."
+- **C.** "Is it still worth selling shoes on Amazon? Yes. Just not the way you are measuring it."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:05 | Is Amazon still worth it if you sell apparel? | IS AMAZON STILL WORTH IT? |
+| 0:05-0:13 | Short answer, yes. But not on the numbers you're watching. | YES. NOT ON THOSE NUMBERS. |
+| 0:13-0:23 | Apparel and footwear are high-return categories. Sizes, fits, two versions of the same shoe sitting on one listing. | THEY COME BACK |
+| 0:23-0:33 | So your ACoS can hold all year while your payout falls, and nothing in the ads report tells you why. | ACoS HOLDS. PAYOUT FALLS. |
+| 0:33-0:42 | It's still worth it. You're measuring the wrong half. Fifteen to twenty minutes on a call, free. | FREE 15-20 MINUTE CALL |
+
+### ⚠ This one breaks the house voice on purpose
+
+**It opens with a question.** The Meta copywriting rules say never do that, and `craft.md` P8
+says the opening construction is a container rather than a hook. **Both are overruled here by
+544,000 views across two versions of the same question.**
+
+The reason it works is that it is not a rhetorical question. It is the viewer's own question,
+said out loud, and then answered in the next five seconds. **The answer must land by 0:08 or the
+exception is not earned.** If a variant delays the answer, cut it.
+
+The written primary text that pairs with this ad should still not open with a question. The
+exception is for the spoken opening only.
+
+---
+
 # Copy pack
 
 ## Primary text, variation 1 — The Third Payment
@@ -536,6 +617,8 @@ is the one that ships.
 | 2 | **Ad 4, Do Not Book** | Single take, no graphics, best qualifier. Cheapest to shoot |
 | 3 | **Ad 1, Paid Three Times** | The core VSL argument |
 | 4 | **Ad 3, One Page Four Buyers** | Needs two screen recordings. Hold it until Ad 6 has run, since Ad 6 is this hook with a stronger body |
+| 2= | **Ad 7, The Truth About Margins** | The only in-niche format proof for the core argument. Single take, no graphics |
+| 2= | **Ad 8, Is Amazon Still Worth It** | 544,000 views across two versions of the question. Breaks house voice on purpose |
 | 5 | **Ad 5, Sales Fell** | Retargeting, not cold, at the full 52 seconds. Proof lands best on people who already watched the VSL. A 38-second cut is specced if it is tested cold |
 
 Pair each ad with the primary text of the same angle. Do not run two variations that say the
