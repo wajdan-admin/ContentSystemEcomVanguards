@@ -417,7 +417,8 @@ is the one that ships.
 ---
 
 # AD 7. The Truth About Amazon Margins After Returns
-**Format borrowed from the only in-niche proof that exists for this argument. ~42 seconds.**
+**Format borrowed from the only in-niche proof that exists for this argument. ~52 seconds.**
+**Close revised by Wajahat 2026-12-05.**
 
 **Reference: THE ECOM KING, "The Truth About Shopify Dropshipping Profit Margins", 111,000
 views.** https://www.youtube.com/shorts/NPiBZ7iV1V0
@@ -443,8 +444,9 @@ instead**, which is also the stronger move: he cannot argue with his own report.
 | 0:00-0:05 | The truth about Amazon margins after returns. | THE TRUTH ABOUT AMAZON MARGINS |
 | 0:05-0:13 | You know your referral fee. You know your FBA fee. You know what an ad costs you per sale. | REFERRAL / FBA / ADS |
 | 0:13-0:22 | Subtract those three and you get the number most sellers call their margin. That number is wrong. | "MARGIN" |
-| 0:22-0:33 | It doesn't have the refund in it. Apparel and footwear come back at a rate that changes the answer, and Amazon charges a returns fee on top. | THE LINE NOBODY SUBTRACTS |
-| 0:33-0:42 | Open your return report and put that number in. Then tell me what your margin is. Fifteen to twenty minutes on a call, free. | FREE 15-20 MINUTE CALL |
+| 0:22-0:33 | It does not have the refund in it. Apparel and footwear come back at a rate that changes the answer, and Amazon charges a returns fee on top of it. | THE LINE NOBODY SUBTRACTS |
+| 0:33-0:41 | Open your return report. Put that number in. Then tell me what your margin is. | OPEN YOUR RETURN REPORT |
+| 0:41-0:52 | I'm taking three Amazon brands right now. Fifteen to twenty minutes on a call, free, on your complex catalog. Book it. | BOOK NOW / FREE 15-20 MINUTE CALL |
 
 **On 0:22.** "At a rate that changes the answer" is deliberate. Apparel and footwear are
 high-return categories and Amazon's returns processing fee genuinely applies to them, both
@@ -453,6 +455,18 @@ number in that line later.**
 
 **Shots, Tier 1 only:** Talha to camera throughout. The three deductions can be plain text
 stacking up on screen. No Seller Central access needed.
+
+**On the revised close.** Wajahat's version ran the report instruction and the whole offer
+through one nine-second slot, which is about twenty seconds of speech. It is split into two
+beats instead, and the ad runs 52 seconds rather than 42. Nothing was dropped: the return
+report, the three brands, the free call and the complex catalog are all in.
+
+**"I'm taking three Amazon brands right now" is now in Ads 5, 5R and 7.** It is still on the
+open list in `brand.md`. One unconfirmed capacity claim across three ads is three times the
+exposure, so it needs the real number before any of them goes live.
+
+**0:22 keeps "does not" rather than "doesn't", as Wajahat wrote it.** On that line the full form
+lands as emphasis, which is the one place in the script where it helps.
 
 ---
 
