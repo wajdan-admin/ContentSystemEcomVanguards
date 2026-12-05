@@ -787,10 +787,11 @@ with questions or exclamation marks. **No figure appears that is not in `brand.m
 
 ## AD 11. What Happens When You Hire Me
 
-**Hook:** "Here's what happens when you hire me to fix your catalog." **[T]**
+**Hook:** "Here's what happens when you hire me to fix your complex catalog on Amazon." **[T]**
 **Template:** *Here's what happens when you hire me as your [role]* — @iammadisonswamy
 (supplied as a file, no URL).
 **Angle: the process, shown in order. ~52 seconds. Cold or retargeting.**
+**FINAL. Revised by Wajahat 2026-12-05.**
 
 **Why this one is worth shooting first of the four.** The buyer has already paid an agency, a
 freelancer and a software tool, and all three left him feeling nobody understood his product.
@@ -800,7 +801,7 @@ is already written down: it is The Three Checks from the landing page, in order,
 hands on it.
 
 ### Hook variants
-- **A.** "Here's what happens when you hire me to fix your catalog."
+- **A.** "Here's what happens when you hire me to fix your complex catalog on Amazon."
 - **B.** "Here's the first thing I do when a brand hands me their catalog."
 - **C.** "Hire me, and the ads are the last thing I touch."
 
@@ -808,10 +809,10 @@ hands on it.
 
 | Time | Voiceover | On screen |
 |---|---|---|
-| 0:00-0:06 | Here's what happens when you hire me to fix your catalog. | HERE IS WHAT HAPPENS |
+| 0:00-0:06 | Here's what happens when you hire me to fix your complex catalog on Amazon. | HERE IS WHAT HAPPENS |
 | 0:06-0:14 | First, I don't touch your ads. I open your return report and sort it by reason. Top seller only. | STEP ONE. RETURNS, BY REASON |
 | 0:14-0:22 | Then your search terms. I'm looking for the ones that took your money last month and never made a single sale. | STEP TWO. PAID, NEVER SOLD |
-| 0:22-0:30 | Then I open your best listing in a private window, the way a stranger sees it, and check who owns the Buy Box. | STEP THREE. BUY BOX, PRIVATE WINDOW |
+| 0:22-0:30 | Then I open your best listing in a private window, the way any stranger sees it, and check who owns the Buy Box. | STEP THREE. BUY BOX, PRIVATE WINDOW |
 | 0:30-0:41 | Those three tell me which of your variants is sitting on a page it doesn't belong on. Then we split it. One page, one kind of buyer. | ONE PAGE. ONE KIND OF BUYER. |
 | 0:41-0:52 | And it's me doing it, start to finish. Fifteen to twenty minutes on a call, free, on your complex catalog, and I'll tell you which of the three is yours. | FREE 15-20 MINUTE CALL |
 
@@ -826,6 +827,23 @@ calendar is not, and a delivery promise in an ad is a promise Talha has to keep.
 **Shots.** Tier 1 throughout. Talha to camera for the whole thing, or to camera on the hook and
 close with three screen recordings in the middle. The Buy Box check in a private window is
 public Amazon and free to film on any listing, including a competitor's.
+
+### On the 2026-12-05 revision
+
+**"Complex catalog on Amazon" in the hook is the qualifier doing its job.** Same change as Ad 12.
+"Fix your catalog" could be any ecommerce store on any platform. Naming Amazon and naming the
+complexity in the first six words means the only person still watching at 0:06 is the one being
+sold to. Hook variant A is updated to match the row, since the row is what gets said.
+
+**"Any stranger" instead of "a stranger".** Stronger, because "a stranger" is one hypothetical
+person and "any stranger" is everybody who lands on the page. It also quietly says the test is
+repeatable, which is the point of the step.
+
+**One thing to decide at the edit.** "Complex catalog" now appears twice, at 0:00 and again at
+0:41. It survives because the close is eleven seconds away from the hook and the phrase is the
+qualifier, so repeating it is not an accident. If it reads as a repeat in the cut, the close
+becomes *"Fifteen to twenty minutes on a call, free, and I'll tell you which of the three is
+yours"* and loses nothing.
 
 ---
 
