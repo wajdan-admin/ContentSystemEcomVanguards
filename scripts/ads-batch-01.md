@@ -563,7 +563,8 @@ find when he does. Run Ad 9 to cold and Ad 7 to anyone who watched it.
 ---
 
 # AD 10. Four Things Decide Your Amazon Payout
-**The countdown with one unfixable item. ~47 seconds. Written 2026-12-05.**
+**The countdown with one unfixable item. ~52 seconds. Written 2026-12-05, revised by Wajahat
+the same day.**
 
 **Reference: Dan Martell, "How to make a $1 million business", 156,757 plays, 4,378 likes.**
 https://www.instagram.com/reel/DgLciEape-q/
@@ -594,12 +595,12 @@ watching.
 
 | Time | Voiceover | On screen |
 |---|---|---|
-| 0:00-0:06 | Four things decide your Amazon payout. Three of them you could fix this week. | FOUR THINGS. THREE ARE FIXABLE. |
-| 0:06-0:13 | One. What Amazon charges you. Referral fee, FBA fee. That one is fixed. Nobody can touch it, including me. | 1. AMAZON'S FEES |
-| 0:13-0:19 | Two. What you pay for a click. Three. How many of those clicks actually buy. | 2. COST PER CLICK / 3. CONVERSION |
-| 0:19-0:27 | Four. How many of those buyers send it back. That's the one nobody counts. | 4. RETURNS |
-| 0:27-0:37 | And two, three and four are all decided by the same thing. The page the ad paid for. Not the campaign. | ONE FIX: THE PAGE |
-| 0:37-0:47 | I'm taking three Amazon brands right now. Fifteen to twenty minutes on a call, free, on your complex catalog. | BOOK NOW / FREE 15-20 MINUTE CALL |
+| 0:00-0:08 | Four things decide your Amazon payout. Three of them you could fix this week. And one of them nobody even looks at. | FOUR THINGS. THREE ARE FIXABLE. |
+| 0:08-0:15 | One. What Amazon charges you. Referral fee, FBA fee. That one is fixed. Nobody can touch it, including me. | 1. AMAZON'S FEES |
+| 0:15-0:21 | Two. What you pay for a click. Three. How many of those clicks actually buy. | 2. COST PER CLICK / 3. CONVERSION |
+| 0:21-0:30 | Four, and this is the one that matters. How many of those buyers send it back. Nobody counts that one. | 4. RETURNS |
+| 0:30-0:40 | And two, three and four are all decided by the same thing. The page the ad paid for. It's not the campaign. | ONE FIX: THE PAGE |
+| 0:40-0:52 | I'm taking three Amazon brands right now. Fifteen to twenty minutes on a call, free, on your complex catalog, and we'll see what's costing you money. | BOOK NOW / FREE 15-20 MINUTE CALL |
 
 **"Nobody can touch it, including me" is the line that makes the ad work.** It is an agency
 telling a buyer what it cannot do, forty seconds before asking for a booking. Every competitor
@@ -613,6 +614,26 @@ greyed out or struck through once he says it is fixed. That visual is the whole 
 
 **Pairs with Ad 9.** This one names returns as the fourth item and moves on. Ad 9 is what
 returns actually cost. Run this cold, Ad 9 to anyone who watched past five seconds.
+
+### On the 2026-12-05 revision
+
+**Wajahat's added clause was "the fourth one is the one everyone ignores", and as written it
+breaks the ad.** In the list, item four is returns, and returns is one of the three that *can*
+be fixed. Item one is Amazon's fees, which is the unfixable one but is also the one every
+seller already knows about. So "the fourth one" collided with both halves of the structure:
+either it contradicted "three of them you could fix", or it called the fees ignored, which they
+are not.
+
+**Fixed by dropping the ordinal: "And one of them nobody even looks at."** Same tease, no
+collision, and it adds a second open loop on top of the count. The viewer now stays for two
+answers rather than one.
+
+**"The most important" became "and this is the one that matters."** Wajahat's version had "the
+most important" and "the one nobody counts" back to back, which says the same thing twice in a
+nine-second slot.
+
+**Everything else in his revision is kept as written**, including "it's not the campaign" and
+the diagnostic promise at the end. The ad runs 52 seconds rather than 47.
 
 ---
 
