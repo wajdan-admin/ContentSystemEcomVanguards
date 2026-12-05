@@ -915,8 +915,8 @@ container, nearest linked example https://www.instagram.com/reel/DgNYbCXMzX4/
 | 0:00-0:07 | I've worked inside fifty Amazon catalogs. Here's where the money actually goes. | 50+ AMAZON BRANDS / 11 ABOVE $1M |
 | 0:07-0:14 | Everybody looks at the bid first. Then the keyword. Then how the campaigns are built. | BID. KEYWORD. STRUCTURE. |
 | 0:14-0:21 | All three are real. In a complex catalog, almost none of it is the problem. | ALMOST NEVER THE PROBLEM |
-| 0:21-0:32 | It goes out on the sales that come back. You pay for the click, the order comes in, then it goes back. The sale goes away. The ad spend doesn't. | WHERE IT ACTUALLY GOES |
-| 0:32-0:42 | And your ACoS still counts that sale, as if it never came back. So the ad report looks good and your payout doesn't. Nothing puts those two side by side. | NO REPORT ADDS THIS UP |
+| 0:21-0:32 | Someone clicks your ad, so you pay for that click. They buy. Then they send it back and get a refund. You don't get your ad money back. That's where it goes. | NO REFUND ON THE AD SPEND |
+| 0:32-0:42 | But in your ad report, that still counts as a sale. So your ACoS looks great. And then your payout comes in low, and nobody can tell you why. | NO REPORT SHOWS YOU THIS |
 | 0:42-0:52 | Fifteen to twenty minutes on a call, free, on your complex catalog, and we'll find where yours is going. | FREE 15-20 MINUTE CALL |
 
 ### On the two numbers in this one
@@ -935,34 +935,44 @@ Amazon's fee treatment on a refund varies by category and programme, and nothing
 pins it down, so the line is out. The argument does not need it: the ad spend is gone whether or
 not a fee came back, and that is the whole point.
 
-### On the 2026-12-05 revision: the middle two rows in plain words
+### On the middle two rows, rewritten twice
 
-**What was wrong with the old 0:21.** *"The clicks that bought and then sent it back"* asked the
-viewer to accept that a click buys something and then returns it. Nothing in the real world does
-that, so he has to translate the sentence before he can agree with it, and at twenty-one seconds
-into a cold ad he does not translate, he scrolls.
+**Wajahat read the second version and said it was still hard to follow.** He was right, and the
+reason is worth writing down, because it is a trap this file has fallen into more than once.
 
-**It is now a sequence of four plain events in the order they happen.** You pay for the click,
-the order comes in, then it goes back. No actor, no metaphor, nothing to decode. Then the whole
-idea lands in eight words: **"The sale goes away. The ad spend doesn't."** That is the concept,
-and it is the shortest the concept can be said.
+**Both earlier versions explained the mechanism instead of telling what happens.** *"It goes out
+on the sales that come back"* and *"the clicks that bought and then sent it back"* are both
+summaries. A summary is something you write after you already understand the thing. The viewer
+does not understand the thing yet, which is the entire reason the ad exists.
 
-**No pronoun for the buyer.** "He buys, he returns it" was one option and it is weaker, because
-it puts a stranger in the middle of a sentence that is about the viewer's money. "The order comes
-in, then it goes back" keeps the viewer as the only person in the row.
+**The row now just says what happens, to him, in order, with nothing summarised.**
 
-**0:32 now gives the reason, not a second description.** The old version said *"nothing adds that
-up for you"* and then said the ACoS part, which is the same point twice. It now runs
-cause-then-consequence: the ACoS still counts a sale that reversed, so one report looks good
-while the payout does not, and nothing in Seller Central shows them together. The third sentence
-earns the on-screen line instead of repeating it.
+> Someone clicks your ad, so you pay for that click. They buy. Then they send it back and get a
+> refund. You don't get your ad money back. That's where it goes.
 
-**One alignment fix.** Wajahat changed 0:14 to *"almost none of it is the problem"*, so the
-on-screen card moved from ALMOST NEVER THE THING to **ALMOST NEVER THE PROBLEM** to match.
+Five short sentences, no metaphor, no abstraction, no noun that stands in for a process. The word
+*refund* does the work that *the sale reversed* was trying to do, and everyone already knows what
+a refund is. **"You don't get your ad money back"** is the whole point of the ad said in eight
+ordinary words.
 
-**0:21's card stays WHERE IT ACTUALLY GOES** because it closes the loop the hook opened. If a
-sharper card is wanted there, THE SALE REVERSES / THE AD SPEND DOES NOT is the alternative, and
-it costs the callback.
+**0:32 now ends on the feeling, not the finding.**
+
+> But in your ad report, that still counts as a sale. So your ACoS looks great. And then your
+> payout comes in low, and nobody can tell you why.
+
+*"Nobody puts those two side by side"* was a fact about Amazon's reporting. **"Nobody can tell you
+why"** is the thing the owner has actually been living with, probably for a year, and it is the
+sentence that makes him book. Same information, aimed at him instead of at the software.
+
+**Cards changed to match.** 0:21 is now NO REFUND ON THE AD SPEND, because the voiceover already
+says "that's where it goes" and the card should add rather than echo. 0:32 is NO REPORT SHOWS YOU
+THIS, which is plain and does not repeat the line underneath it.
+
+**"Payout", not "bank account".** The more human phrasing was *"your bank account doesn't agree"*,
+and it is out on purpose. Meta's personal-attributes policy does not allow an ad to assert or
+imply the reader's financial situation, and a line about his bank account is exactly the kind of
+thing that gets a creative rejected. *Payout* is the campaign's own word, it means the same
+thing, and it is safe.
 
 ---
 
