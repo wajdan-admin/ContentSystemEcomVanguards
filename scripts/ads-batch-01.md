@@ -831,10 +831,11 @@ public Amazon and free to film on any listing, including a competitor's.
 
 ## AD 12. The Rule Of One
 
-**Hook:** "The rule of one. One page, one kind of buyer." **[B]**
+**Hook:** "The rule of one on Amazon. One page, one kind of buyer." **[B]**
 **Template:** *The rule of [numbers]* — @uncensoredcmo, "The 3/5/7/9 rule of business",
 **3,142,149 plays · 104,792 likes** · https://www.instagram.com/reel/DcwGOO6kd6g/
-**Angle: a named rule, then the test. ~50 seconds. Cold.**
+**Angle: a named rule, then the test. ~52 seconds. Cold.**
+**FINAL. Revised by Wajahat 2026-12-05. Separate PDF: `scripts/ecomvanguards-ad-12.pdf`.**
 
 **Why the template works and what it costs.** Calling something a rule makes it a discipline
 rather than an opinion, and a rule is repeatable: the viewer can say it back to his own agency.
@@ -842,7 +843,7 @@ The cost is that a rule invites a counterexample, so the body has to concede imm
 every brand breaks this one, and that breaking it was the right call at the time.
 
 ### Hook variants
-- **A.** "The rule of one. One page, one kind of buyer."
+- **A.** "The rule of one on Amazon. One page, one kind of buyer."
 - **B.** "There's one rule in Amazon listings, and your best seller breaks it."
 - **C.** "The rule of one. Every brand I've opened has broken it."  *(C is [T], A and B are [B])*
 
@@ -850,9 +851,9 @@ every brand breaks this one, and that breaking it was the right call at the time
 
 | Time | Voiceover | On screen |
 |---|---|---|
-| 0:00-0:05 | The rule of one. One page, one kind of buyer. | THE RULE OF ONE |
-| 0:05-0:13 | Break it, and the page has to guess who just landed on it. You paid for that click either way. | THE PAGE HAS TO GUESS |
-| 0:13-0:24 | And every Amazon brand breaks it, because breaking it worked. Adding one more colour, one more model, to a listing that already ranked was the right call at the time. | IT WORKED. THAT IS WHY IT IS A MESS. |
+| 0:00-0:05 | The rule of one on Amazon. One page, one kind of buyer. | THE RULE OF ONE |
+| 0:05-0:13 | You break it, and the page has to guess who just landed on it. You will pay for that click either way. | THE PAGE HAS TO GUESS |
+| 0:13-0:24 | And every Amazon brand breaks it, because breaking it worked. Adding one more colour or model to a listing that already ranked was the right call at the time. | IT WORKED. THAT IS WHY IT IS A MESS. |
 | 0:24-0:34 | Thirty parent listings later, seven hundred SKUs, and the page that ranks for everything converts for nobody in particular. | 30 LISTINGS / 700 SKUs |
 | 0:34-0:42 | Test it yourself. Open your best seller in a private window and read it like a stranger. Can you tell which one is yours without reading the bullets? | OPEN IT IN A PRIVATE WINDOW |
 | 0:42-0:52 | If you can't, your ads aren't the problem. Fifteen to twenty minutes on a call, free, and we'll go through your complex catalog. | FREE 15-20 MINUTE CALL |
@@ -863,6 +864,16 @@ contrarian line for exactly that reason. It is also true: the catalog grew becau
 
 **[B], so it ships without Talha.** The whole thing can be shot as screen recordings with a
 voiceover, which makes it the one to use when scheduling is the constraint.
+
+### On the 2026-12-05 revision
+
+**"On Amazon" in the hook is a qualifier, not a filler.** "The rule of one" on its own is a
+copywriting term, and the wrong audience stops for it. Naming the platform in the first three
+words disqualifies everyone who does not sell there, which is what a cold ad is supposed to do.
+
+**"You break it" and "you will pay" put the viewer in it.** The earlier draft said "break it" and
+"you paid", describing a thing that happens. It now says the viewer does it and will keep paying
+for it, which is the same claim aimed at someone instead of at nobody.
 
 ---
 
