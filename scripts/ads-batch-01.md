@@ -511,6 +511,57 @@ exception is for the spoken opening only.
 
 ---
 
+# AD 9. What A High Return Rate Actually Costs You
+**The insider reveal. ~52 seconds. Written 2026-12-05.**
+
+**Reference: "Amazon Bans Accounts Over Return Rates, Former Manager Reveals Why", 219,258
+plays.** https://www.tiktok.com/@kjybb3g3p2/video/7711360326465359117
+
+**Why this format.** Someone on the inside explains a consequence the audience did not know
+they were exposed to. It is the only format in the whole swipe where the speaker's experience
+*is* the hook, which suits a one-man agency with four years and 50+ brands behind him.
+
+### ⚠ The insider claim has to stay accurate
+
+The reference video is a **former Amazon manager**. **Talha is not, and must never be framed as
+one.** He has been inside sellers' catalogs, not inside Amazon. "Four years inside Amazon
+catalogs" is true and is the line. Anything that implies he worked at Amazon is a
+misrepresentation and is not negotiable.
+
+The reference also claims Amazon **bans** accounts over return rates. **That claim is not
+repeated here.** It is a stranger's assertion on TikTok, nothing in `brand.md` supports it, and
+an account-closure threat is exactly the kind of fear claim Meta reviews hard.
+
+### Hook variants
+- **A.** "Four years inside Amazon catalogs. Here's what a high return rate actually costs you, and it isn't the refund."
+- **B.** "The refund is the cheapest part of a return."
+- **C.** "Everyone counts the refund. Almost nobody counts the other four."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:06 | Four years inside Amazon catalogs. Here's what a high return rate actually costs you, and it isn't the refund. | IT IS NOT THE REFUND |
+| 0:06-0:14 | The refund is the part you can see. You give back the hundred dollars and you move on. | THE PART YOU SEE |
+| 0:14-0:24 | Here's the rest. You already paid for that click. In apparel and shoes Amazon charges a returns fee on top. And the unit often comes back unsellable. | THE CLICK / THE RETURNS FEE / THE UNIT |
+| 0:24-0:34 | Then the review. One bad fit review sits on that listing and lowers conversion for every buyer who lands there afterwards. You pay for those clicks too. | THE REVIEW STAYS |
+| 0:34-0:42 | None of that is in your ACoS. It's in a different report, weeks later. | NOT IN YOUR ACoS |
+| 0:42-0:52 | I'm taking three Amazon brands right now. Fifteen to twenty minutes on a call, free, on your complex catalog. | BOOK NOW / FREE 15-20 MINUTE CALL |
+
+**Every cost named at 0:14 and 0:24 is a mechanism, not a statistic.** The click was paid for.
+Amazon's returns processing fee genuinely applies in apparel and footwear. Units do come back
+unsellable. A review does sit on the listing and affect conversion. **No percentage, no dollar
+figure and no return rate appears anywhere in this script, and none should be added.**
+
+**Shots, Tier 1 only:** Talha to camera, single take. The four costs can stack as plain text.
+Lower production than Ads 1 to 8, deliberately: the million-play reference in `hooks-social.md`
+is a phone held badly by someone annoyed, and `craft.md` P5 says the same thing.
+
+**Pairs with Ad 7.** Ad 7 asks him to open his return report. This one tells him what he will
+find when he does. Run Ad 9 to cold and Ad 7 to anyone who watched it.
+
+---
+
 # Copy pack
 
 ## Primary text, variation 1 — The Third Payment
@@ -631,6 +682,7 @@ exception is for the spoken opening only.
 | 2 | **Ad 4, Do Not Book** | Single take, no graphics, best qualifier. Cheapest to shoot |
 | 3 | **Ad 1, Paid Three Times** | The core VSL argument |
 | 4 | **Ad 3, One Page Four Buyers** | Needs two screen recordings. Hold it until Ad 6 has run, since Ad 6 is this hook with a stronger body |
+| 2= | **Ad 9, What A High Return Rate Costs** | Insider format, lowest production in the batch, and the returns angle has a 1,020,098-play proof in `hooks-social.md` |
 | 2= | **Ad 7, The Truth About Margins** | The only in-niche format proof for the core argument. Single take, no graphics |
 | 2= | **Ad 8, Is Amazon Still Worth It** | 544,000 views across two versions of the question. Breaks house voice on purpose |
 | 5 | **Ad 5, Sales Fell** | Retargeting, not cold, at the full 52 seconds. Proof lands best on people who already watched the VSL. A 38-second cut is specced if it is tested cold |
