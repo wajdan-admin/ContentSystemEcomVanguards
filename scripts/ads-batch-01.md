@@ -773,3 +773,186 @@ The on-screen disclaimers on Ad 5 are not part of that clearance and are not neg
 are a Meta substantiation requirement as much as an honesty one: the period, the payout
 definition, the brand's own 17% fall, and "one client, results vary". Run the ad without them
 and the claim is unsupported.
+
+---
+
+# Batch from the hook templates, 2026-12-05
+
+Four hooks chosen by Wajahat out of `scripts/hook-bank.md`. Each one carries the template it
+came from and the reel that template was taken from. Same voice rules as the rest of the file:
+voiceover keeps Talha's contractions, on-screen text does not contract and does not punctuate
+with questions or exclamation marks. **No figure appears that is not in `brand.md`.**
+
+---
+
+## AD 11. What Happens When You Hire Me
+
+**Hook:** "Here's what happens when you hire me to fix your catalog." **[T]**
+**Template:** *Here's what happens when you hire me as your [role]* — @iammadisonswamy
+(supplied as a file, no URL).
+**Angle: the process, shown in order. ~52 seconds. Cold or retargeting.**
+
+**Why this one is worth shooting first of the four.** The buyer has already paid an agency, a
+freelancer and a software tool, and all three left him feeling nobody understood his product.
+He is not asking what the mechanism is. He is asking what the first fortnight actually looks
+like, and nobody has ever told him. This format answers that and nothing else, and the answer
+is already written down: it is The Three Checks from the landing page, in order, with Talha's
+hands on it.
+
+### Hook variants
+- **A.** "Here's what happens when you hire me to fix your catalog."
+- **B.** "Here's the first thing I do when a brand hands me their catalog."
+- **C.** "Hire me, and the ads are the last thing I touch."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:06 | Here's what happens when you hire me to fix your catalog. | HERE IS WHAT HAPPENS |
+| 0:06-0:14 | First, I don't touch your ads. I open your return report and sort it by reason. Top seller only. | STEP ONE. RETURNS, BY REASON |
+| 0:14-0:22 | Then your search terms. I'm looking for the ones that took your money last month and never made a single sale. | STEP TWO. PAID, NEVER SOLD |
+| 0:22-0:30 | Then I open your best listing in a private window, the way a stranger sees it, and check who owns the Buy Box. | STEP THREE. BUY BOX, PRIVATE WINDOW |
+| 0:30-0:41 | Those three tell me which of your variants is sitting on a page it doesn't belong on. Then we split it. One page, one kind of buyer. | ONE PAGE. ONE KIND OF BUYER. |
+| 0:41-0:52 | And it's me doing it, start to finish. Fifteen to twenty minutes on a call, free, on your complex catalog, and I'll tell you which of the three is yours. | FREE 15-20 MINUTE CALL |
+
+**Everything in this script is already on the landing page.** The three steps are the three
+diagnostics under CHECK THESE TODAY. "One page, one kind of buyer" is the Tommaso fix from Ad 5.
+"Me doing it, start to finish" is the comparison table's own differentiator, *one accountable
+person, start to finish*, against an agency's *a few people on different parts*.
+
+**Deliberately no timeline.** No week one, no first thirty days. The order is documented; the
+calendar is not, and a delivery promise in an ad is a promise Talha has to keep.
+
+**Shots.** Tier 1 throughout. Talha to camera for the whole thing, or to camera on the hook and
+close with three screen recordings in the middle. The Buy Box check in a private window is
+public Amazon and free to film on any listing, including a competitor's.
+
+---
+
+## AD 12. The Rule Of One
+
+**Hook:** "The rule of one. One page, one kind of buyer." **[B]**
+**Template:** *The rule of [numbers]* — @uncensoredcmo, "The 3/5/7/9 rule of business",
+**3,142,149 plays · 104,792 likes** · https://www.instagram.com/reel/DcwGOO6kd6g/
+**Angle: a named rule, then the test. ~50 seconds. Cold.**
+
+**Why the template works and what it costs.** Calling something a rule makes it a discipline
+rather than an opinion, and a rule is repeatable: the viewer can say it back to his own agency.
+The cost is that a rule invites a counterexample, so the body has to concede immediately that
+every brand breaks this one, and that breaking it was the right call at the time.
+
+### Hook variants
+- **A.** "The rule of one. One page, one kind of buyer."
+- **B.** "There's one rule in Amazon listings, and your best seller breaks it."
+- **C.** "The rule of one. Every brand I've opened has broken it."  *(C is [T], A and B are [B])*
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:05 | The rule of one. One page, one kind of buyer. | THE RULE OF ONE |
+| 0:05-0:13 | Break it, and the page has to guess who just landed on it. You paid for that click either way. | THE PAGE HAS TO GUESS |
+| 0:13-0:24 | And every Amazon brand breaks it, because breaking it worked. Adding one more colour, one more model, to a listing that already ranked was the right call at the time. | IT WORKED. THAT IS WHY IT IS A MESS. |
+| 0:24-0:34 | Thirty parent listings later, seven hundred SKUs, and the page that ranks for everything converts for nobody in particular. | 30 LISTINGS / 700 SKUs |
+| 0:34-0:42 | Test it yourself. Open your best seller in a private window and read it like a stranger. Can you tell which one is yours without reading the bullets? | OPEN IT IN A PRIVATE WINDOW |
+| 0:42-0:52 | If you can't, your ads aren't the problem. Fifteen to twenty minutes on a call, free, and we'll go through your complex catalog. | FREE 15-20 MINUTE CALL |
+
+**This is the warm one in the set.** "It worked, that is why it is a mess" is the only line in the
+whole file that tells the owner he was not stupid, and it is the hook bank's highest-rated
+contrarian line for exactly that reason. It is also true: the catalog grew because the brand grew.
+
+**[B], so it ships without Talha.** The whole thing can be shot as screen recordings with a
+voiceover, which makes it the one to use when scheduling is the constraint.
+
+---
+
+## AD 13. Fifty Catalogs
+
+**Hook:** "I've worked inside fifty Amazon catalogs. Here's where the money actually goes." **[T]**
+**Template:** *[Authority] ranks [what your audience spends money on]* — the authority-reveal
+container, nearest linked example https://www.instagram.com/reel/DgNYbCXMzX4/
+**Angle: authority, then a reveal that nobody can check on their own. ~52 seconds. Cold.**
+
+### Hook variants
+- **A.** "I've worked inside fifty Amazon catalogs. Here's where the money actually goes."
+- **B.** "Fifty Amazon catalogs. The money leaves the same way in nearly all of them."
+- **C.** "Four years inside Amazon catalogs. Here's the leak nobody reports on."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:07 | I've worked inside fifty Amazon catalogs. Here's where the money actually goes. | 50+ AMAZON BRANDS / 11 ABOVE $1M |
+| 0:07-0:14 | Everybody looks at the bid first. Then the keyword. Then how the campaigns are built. | BID. KEYWORD. STRUCTURE. |
+| 0:14-0:21 | All three are real. In a complex catalog, almost none of it is the thing. | ALMOST NEVER THE THING |
+| 0:21-0:32 | It goes out through the clicks that bought and then sent it back. The ad paid. The sale reversed. And the return sits on the listing it came from. | WHERE IT ACTUALLY GOES |
+| 0:32-0:42 | And nothing adds that up for you. Your ACoS doesn't know a refund happened. That's why your payout reads thinner than your ad numbers say it should. | NO REPORT ADDS THIS UP |
+| 0:42-0:52 | Fifteen to twenty minutes on a call, free, on your complex catalog, and we'll find where yours is going. | FREE 15-20 MINUTE CALL |
+
+### On the two numbers in this one
+
+**"Fifty" is safe and it is understated.** `brand.md`: *"Four years, 50+ Amazon brands optimised,
+11 of them above $1M in annual sales."* Fifty is the floor of a stated figure, so the script sits
+inside the claim rather than on top of it.
+
+**The on-screen "11 ABOVE $1M" is positioning, not a result.** The site states it as a fact about
+the brands he has worked with, not as something he caused, and the voiceover never says he took
+them there. **Do not let a caption, a comment reply or an edit turn it into one.** If that line
+reads as a result claim in the cut, drop it and leave "50+ AMAZON BRANDS" alone.
+
+**What is deliberately not said.** An earlier draft had *"Amazon kept its fees"* on the reversal.
+Amazon's fee treatment on a refund varies by category and programme, and nothing in `brand.md`
+pins it down, so the line is out. The argument does not need it: the ad spend is gone whether or
+not a fee came back, and that is the whole point.
+
+---
+
+## AD 14. The Real Reason
+
+**Hook:** "The real reason most Amazon brands struggle with ads is the page the ad paid for." **[B]**
+**Template:** *The real reason most people struggle with X is [Y]* — container library, 2026-12-05.
+**Angle: the thesis, stated flat, then defended. ~52 seconds. Cold, top of funnel.**
+
+**This is the whole offer in one sentence.** Every other ad in the file arrives at this line.
+This one opens with it and spends the rest of the time earning it, which makes it the right
+first touch for someone who has never heard of EcomVanguards.
+
+### Hook variants
+- **A.** "The real reason most Amazon brands struggle with ads is the page the ad paid for."
+- **B.** "The real reason your Amazon ads underperform has nothing to do with your ads."
+- **C.** "Nobody struggles with Amazon ads. They struggle with the page the ad paid for."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:07 | The real reason most Amazon brands struggle with ads is the page the ad paid for. | THE PAGE THE AD PAID FOR |
+| 0:07-0:14 | Your ad buys one thing. A click. Everything that happens after that belongs to the page. | THE AD BUYS A CLICK |
+| 0:14-0:25 | If the page can't tell this buyer from the next one, he picks wrong. It turns up, it isn't right, it goes back. And the click was paid for before any of that. | THE PAGE DECIDES THE REST |
+| 0:25-0:36 | So the ad account takes the blame for something it never touched. You lower the bid, you tighten the match type, and the returns don't move, because nothing you changed was the reason. | YOU CANNOT FIX THIS IN THE CAMPAIGN |
+| 0:36-0:43 | A clean listing with ordinary ads beats a confusing listing with perfect ads. | — |
+| 0:43-0:52 | Fifteen to twenty minutes on a call, free, on your complex catalog, and we'll start with the page. | FREE 15-20 MINUTE CALL |
+
+**0:25-0:36 is the one that converts this audience.** The page already concedes *"I believe you.
+Ad skill is not the question."* This row is that concession turned into an argument: he has
+already tried lowering the bid and tightening the match type, it did not work, and this is the
+first explanation he has been given that does not imply he is bad at ads.
+
+**[B], and it is the cheapest of the four to produce.** No case study, no figures, no
+disclaimers, nothing to substantiate. One voiceover over listing screen recordings.
+
+---
+
+## Where these four go in the test order
+
+| Ad | Tag | Funnel position | Produce when |
+|---|---|---|---|
+| **14. The Real Reason** | B | Cold, first touch | First. Nothing to clear, nothing to substantiate, no Talha needed |
+| **12. The Rule Of One** | B | Cold | First. Same reason, and it is the only warm script in the file |
+| **11. What Happens When You Hire Me** | T | Cold or retargeting | Next time Talha is in front of a camera. Highest intent of the four |
+| **13. Fifty Catalogs** | T | Cold | Same session as 11. Check the "11 ABOVE $1M" caption before it ships |
+
+**None of these four carry the Tommaso figures,** so none of them carry the four disclaimers, and
+none of them need the three-brands capacity line. That is deliberate: Ads 5, 5R, 7, 9 and 10 all
+repeat "I'm taking three Amazon brands right now", and until that number is confirmed it should
+not spread into a sixth and seventh script.
