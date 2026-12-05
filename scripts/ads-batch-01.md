@@ -562,6 +562,60 @@ find when he does. Run Ad 9 to cold and Ad 7 to anyone who watched it.
 
 ---
 
+# AD 10. Four Things Decide Your Amazon Payout
+**The countdown with one unfixable item. ~47 seconds. Written 2026-12-05.**
+
+**Reference: Dan Martell, "How to make a $1 million business", 156,757 plays, 4,378 likes.**
+https://www.instagram.com/reel/DgLciEape-q/
+
+Hook as it ran: *"Five things make a million dollar business. Four of them you could do right
+now."* Template: **[N] things make [outcome]. [N minus 1] you could do right now.**
+
+**Why this format.** The number sets an expectation the viewer stays to see closed, and the
+"minus one" does something cleverer: by admitting one item is out of reach it makes the other
+three feel available rather than salesy. **It is the only hook in the library that gains
+credibility by conceding something.**
+
+**Why it suits EcomVanguards better than it suited the original.** Talha genuinely has an
+unfixable item. Amazon's fees are fixed and no agency can touch them, so the concession is true
+rather than rhetorical. And the three that remain all resolve to the same cause, which is the
+whole argument.
+
+### Hook variants
+- **A.** "Four things decide your Amazon payout. Three of them you could fix this week."
+- **B.** "Four things decide what Amazon pays you. You only control three."
+- **C.** "Four numbers decide your payout. Your agency is working on one of them."
+
+**Variant C is the sharpest and the most exposed.** It is a swipe at the category, which
+`meta-swipe.md` supports, but it invites "which one?" in the comments. Worth testing, worth
+watching.
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:06 | Four things decide your Amazon payout. Three of them you could fix this week. | FOUR THINGS. THREE ARE FIXABLE. |
+| 0:06-0:13 | One. What Amazon charges you. Referral fee, FBA fee. That one is fixed. Nobody can touch it, including me. | 1. AMAZON'S FEES |
+| 0:13-0:19 | Two. What you pay for a click. Three. How many of those clicks actually buy. | 2. COST PER CLICK / 3. CONVERSION |
+| 0:19-0:27 | Four. How many of those buyers send it back. That's the one nobody counts. | 4. RETURNS |
+| 0:27-0:37 | And two, three and four are all decided by the same thing. The page the ad paid for. Not the campaign. | ONE FIX: THE PAGE |
+| 0:37-0:47 | I'm taking three Amazon brands right now. Fifteen to twenty minutes on a call, free, on your complex catalog. | BOOK NOW / FREE 15-20 MINUTE CALL |
+
+**"Nobody can touch it, including me" is the line that makes the ad work.** It is an agency
+telling a buyer what it cannot do, forty seconds before asking for a booking. Every competitor
+in `meta-swipe.md` is promising. **Do not cut it to save time.**
+
+**All four items are structural, not numerical.** No fee percentage, no conversion rate, no
+return rate. Nothing here needs substantiating and nothing should be added.
+
+**Shots, Tier 1 only:** Talha to camera. The four items stack as plain text, with item one
+greyed out or struck through once he says it is fixed. That visual is the whole hook.
+
+**Pairs with Ad 9.** This one names returns as the fourth item and moves on. Ad 9 is what
+returns actually cost. Run this cold, Ad 9 to anyone who watched past five seconds.
+
+---
+
 # Copy pack
 
 ## Primary text, variation 1 — The Third Payment
@@ -682,6 +736,7 @@ find when he does. Run Ad 9 to cold and Ad 7 to anyone who watched it.
 | 2 | **Ad 4, Do Not Book** | Single take, no graphics, best qualifier. Cheapest to shoot |
 | 3 | **Ad 1, Paid Three Times** | The core VSL argument |
 | 4 | **Ad 3, One Page Four Buyers** | Needs two screen recordings. Hold it until Ad 6 has run, since Ad 6 is this hook with a stronger body |
+| 2= | **Ad 10, Four Things Decide Your Payout** | Concedes one item, which no competitor does. Single take, plain text, strongest cold opener of the new batch |
 | 2= | **Ad 9, What A High Return Rate Costs** | Insider format, lowest production in the batch, and the returns angle has a 1,020,098-play proof in `hooks-social.md` |
 | 2= | **Ad 7, The Truth About Margins** | The only in-niche format proof for the core argument. Single take, no graphics |
 | 2= | **Ad 8, Is Amazon Still Worth It** | 544,000 views across two versions of the question. Breaks house voice on purpose |
