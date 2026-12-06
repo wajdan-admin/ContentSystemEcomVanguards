@@ -172,3 +172,170 @@ competitors have the same mess"*. **Ask Talha, he will know in thirty seconds.**
 
 **Meta policy.** Every item is about the catalog or about what the viewer does. Nothing asserts
 anything about the viewer himself, so the personal-attributes rule is clear.
+
+---
+
+# Teardown 2: the "ten things I don't do" reel
+**Supplied by Wajahat 2026-12-06. Scraped and transcribed 2026-12-06.**
+
+| | |
+|---|---|
+| Creator | **Dan Martell** again. Third reel of his in this file |
+| URL | https://www.instagram.com/reel/DgTK_TANM20/ |
+| Caption | *"10 things I DON'T do as a 9 figure CEO."* |
+| Spoken hook | *"10 things that I don't do as a 46 year old multi-millionaire."* |
+| Length | **47.5 seconds** |
+| Plays | **91,437** |
+| Likes | 1,712 · Comments 44 |
+| Posted | **2026-11-28**, eight days before this teardown |
+
+**Two corrections to the brief.** It is not *"ten things I do"*, it is **"ten things I don't do"**.
+The negative is the entire format. And the caption and the spoken hook do not match: the caption
+claims *9 figure CEO*, the voiceover says *46 year old multi-millionaire*. The caption escalates
+the claim. Worth knowing, not worth copying.
+
+## Transcript, verbatim
+
+```
+[00.0-03.2] 10 things that I don't do as a 46 year old multi-millionaire.
+[03.2-06.6] 1. I don't charge by the hour. I charge for the size of the problem I'm fixing.
+[06.6-10.2] 2. I don't ask if I can afford something. I ask how can I afford it?
+[10.2-14.8] 3. I don't avoid my bank account. I check with my eyeballs how much is in there every single day.
+[14.8-18.3] 4. I don't smoke, drink, or hang out with people that do either of those.
+[18.3-22.2] 5. I don't take advice from anyone who isn't living the life I want.
+[22.2-26.7] 6. I don't doom scroll or watch the fucking news. I use social media to feed my mind.
+[26.7-31.4] 7. I don't wait until I feel ready. I start messy and figure it out along the way.
+[31.4-36.0] 8. I don't balance my work life and my personal life. I just integrate them into one.
+[36.0-041.3] 9. I don't say yes to everything that just looks good on paper. If it's not a fuck yeah, it's a fuck no.
+[41.3-45.0] 10. I don't think in days or years, I think in decades.
+[45.0-47.4] If you have broke people habits, you will live a broke life.
+```
+
+## The engine
+
+**Every item is one sentence pair: "I don't X. I Y instead."** Seven of the ten carry the
+replacement clause. Items 4 and 5 are pure negation with nothing offered, and item 9 swaps the
+replacement for a punchline. **The negation is what makes it work:** saying what you do is a
+claim the viewer has to evaluate, and saying what you refuse to do is a position he can agree
+with instantly. It also implies the opposite is common, which quietly indicts everyone else
+without naming anybody.
+
+**It closes on a thesis, not a tenth item.** *"If you have broke people habits, you will live a
+broke life."* That line is why the list mattered. Note that the "five reasons" reel had **no
+close at all**. Dan does both, so neither is a rule.
+
+## The finding that actually matters
+
+Three reels, one account, same count format:
+
+| Reel | Plays | Age at scrape | Rough pace | Likes per play |
+|---|---|---|---|---|
+| **Five reasons ADHD makes you money** | 96,291 | **1 day** | ~96K/day | **2.65%** |
+| Five things make a million dollar business | 156,757 | older | — | 2.79% |
+| **Ten things I don't do** | 91,437 | **8 days** | ~11K/day | 1.87% |
+
+**The reframe beats the bare list by roughly eight to one on pace, on the same account, with the
+same count mechanic.** The ADHD reel takes something everyone calls a defect and flips it. The
+ten-things reel is a well-built list of opinions with nothing flipped.
+
+**So the count is not the active ingredient. The reframe is.** That is a direct argument for
+shooting **Ad 15** (the complex catalog as a moat) before **Ad 16** below.
+
+## Item count sets the pace, and pace decides what an item can contain
+
+| | Items | Seconds per item | What fits in one item |
+|---|---|---|---|
+| Ten things I don't do | 10 | **~4.2s** | One sentence pair. No image, no example, no dialogue |
+| Five reasons | 5 | **~8.4s** | Name it, restate it, and give it a picture |
+
+**This is the real decision, not the number.** Ten items buys breadth and costs every concrete
+image. Five items buys the dog on the boat. There is no version where you get both.
+
+## What does not transfer
+
+- **The profanity**, twice. Out, same reason as before.
+- **The caption escalating past the voiceover.** A Meta ad's copy and creative have to agree,
+  and a mismatch here is a review risk rather than a clever move.
+- **Ten cards on screen in forty-two seconds.** `craft.md` P5: production value is inversely
+  correlated with performance. Dan shoots this as one unbroken take to camera. **Shoot it that
+  way.** The cards in the script below are there for the editor to use sparingly, not to cut to
+  ten times.
+
+---
+
+# AD 16. Ten Things I Do Not Do With An Amazon Account
+
+**Hook:** "Ten things I don't do after four years inside Amazon catalogs." **[T]**
+**Template:** *[N] things I don't do as a [credential]* — @danmartell, 91,437 plays ·
+https://www.instagram.com/reel/DgTK_TANM20/
+**Angle: differentiation by refusal. ~52 seconds. Cold or retargeting.**
+
+**Why this format suits EcomVanguards better than it suits most businesses.** The buyer has
+already hired an agency, a freelancer and a PPC tool. He does not need to hear what Talha does,
+he needs to hear what Talha **refuses** to do, because every refusal is a thing one of those
+three did to him. **This is the landing page's comparison table turned into a reel**, and every
+item below is already in `brand.md` or in an approved script.
+
+**Correction to the brief: it is four years, not six.** `brand.md`: *"Four years, 50+ Amazon
+brands optimised, 11 of them above $1M in annual sales."* The hook uses four, or uses fifty
+catalogs, or uses neither.
+
+### Hook variants
+- **A.** "Ten things I don't do after four years inside Amazon catalogs."
+- **B.** "Ten things I don't do with an Amazon ad account."
+- **C.** "Ten things your Amazon agency does that I don't."
+
+### Script
+
+| Time | Voiceover | On screen |
+|---|---|---|
+| 0:00-0:04 | Ten things I don't do after four years inside Amazon catalogs. | TEN THINGS I DO NOT DO |
+| 0:04-0:08 | One. I don't start with your ads. I start with your return report. | 1. RETURNS FIRST |
+| 0:08-0:12 | Two. I don't lower your ACoS. I raise what Amazon actually pays you. | 2. PAYOUT, NOT ACoS |
+| 0:12-0:16 | Three. I don't put a team on your account. It's me, start to finish. | 3. ME, NOT A TEAM |
+| 0:16-0:20 | Four. I don't ask you for more budget. I ask which listing is eating it. | 4. NOT MORE BUDGET |
+| 0:20-0:25 | Five. I don't fix bids on a page that confuses the buyer. I split the page first. | 5. SPLIT THE PAGE FIRST |
+| 0:25-0:29 | Six. I don't count a sale that came back as a sale. Your ad report does. | 6. A REFUND IS NOT A SALE |
+| 0:29-0:33 | Seven. I don't take brands doing under half a million a year on Amazon. | 7. $500K+ ONLY |
+| 0:33-0:38 | Eight. I don't take brands who want the payout up and the listings left alone. | 8. THE LISTINGS HAVE TO MOVE |
+| 0:38-0:42 | Nine. I don't promise you growth. I find what's leaking and I fix it. | 9. NO GROWTH PROMISES |
+| 0:42-0:47 | Ten. I don't charge you to find out. Fifteen to twenty minutes on a call, free. | 10. FREE 15-20 MINUTE CALL |
+| 0:47-0:52 | A clean listing with ordinary ads beats a confusing listing with perfect ads. | — |
+
+### Three things this script does on purpose
+
+**The CTA is item ten.** Dan's reel has no ask at all, which a paid ad cannot afford. Making the
+free call the final refusal (*"I don't charge you to find out"*) buys the ask for free: it reads
+as the last item in the list rather than as a pivot into selling.
+
+**Items seven and eight are disqualifiers, and they are the credibility valve.** Two of the ten
+turn business away. That is this script's version of Dan's *"it's kind of a double-edged sword"*,
+and without them a list of ten refusals is just boasting. They are also both already approved:
+the $500K threshold is on the page, and item eight is Wajahat's own wording from Ad 4.
+
+**The close is the thesis, not an eleventh item.** *"A clean listing with ordinary ads beats a
+confusing listing with perfect ads"* is the hook bank's contrarian line and it does the same job
+as *"broke people habits, broke life"*: it tells the viewer why the preceding list mattered.
+
+### Everything in it is already verified
+
+| Item | Where it comes from |
+|---|---|
+| 1 | Ad 11, "First, I don't touch your ads" |
+| 2 | The central thesis of the whole offer |
+| 3 | Landing page comparison table, *one accountable person, start to finish* |
+| 4, 5 | The Tommaso mechanism, Ad 5 |
+| 6 | The ACoS and refund argument, Ads 7 and 13 |
+| 7 | The $500K threshold stated on the page |
+| 8 | Ad 4 disqualifier, Wajahat's wording 2026-12-04 |
+| 9 | Ad 5, *"we didn't grow them, we found the problem and fixed it"* |
+| 10 | The free call, 15 to 20 minutes |
+
+**No invented numbers, no Tommaso figures, no disclaimers, no capacity line.** The only factual
+claims are the four years and the $500K floor, both straight off `brand.md`.
+
+### Production note
+
+**One take, to camera, no cuts.** Ten cards in forty-two seconds is the most over-produced thing
+this file could ask for and `craft.md` P5 says that is exactly what makes a reel read as an
+advertisement. The cards above are an editor's option on three or four items, not a storyboard.
